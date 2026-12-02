@@ -1,0 +1,11 @@
+topo,seed_file,batch,n_switches,n_links,n_flows,energy_saving_percent,mip_gap,solve_time_sec,status
+awad_india35,seed_awad_india35_nf10.json,21,35,80,10,51.5124,7.244335332244981e-05,3.833,OPTIMAL
+awad_india35,seed_awad_india35_nf10.json,22,35,80,10,48.6562,9.881948720295935e-05,2.843,OPTIMAL
+awad_india35,seed_awad_india35_nf10.json,23,35,80,10,45.8036,9.361812446897577e-05,7.417,OPTIMAL
+awad_india35,seed_awad_india35_nf10.json,24,35,80,10,51.5089,8.04867840701655e-05,3.231,OPTIMAL
+awad_india35,seed_awad_india35_nf10.json,25,35,80,10,42.951,6.157172079302521e-05,13.866,OPTIMAL
+awad_india35,seed_awad_india35_nf10.json,26,35,80,10,45.8036,6.481254770999627e-05,2.828,OPTIMAL
+awad_india35,seed_awad_india35_nf10.json,27,35,80,10,48.6562,9.881948720295935e-05,3.18,OPTIMAL
+awad_india35,seed_awad_india35_nf10.json,28,35,80,10,48.6562,9.881948720295935e-05,5.093,OPTIMAL
+awad_india35,seed_awad_india35_nf10.json,29,35,80,10,48.6562,6.841349114108201e-05,3.333,OPTIMAL
+awad_india35,seed_awad_india35_nf10.json,30,35,80,10,42.951,9.577823234422196e-05,3.945,OPTIMAL

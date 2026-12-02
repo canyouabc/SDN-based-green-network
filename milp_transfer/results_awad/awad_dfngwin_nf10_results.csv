@@ -1,0 +1,11 @@
+topo,seed_file,batch,n_switches,n_links,n_flows,energy_saving_percent,mip_gap,solve_time_sec,status
+awad_dfngwin,seed_awad_dfngwin_nf10.json,21,11,47,10,0.4237,0.0002239335166272842,60.237,TIME_LIMIT(次佳解)
+awad_dfngwin,seed_awad_dfngwin_nf10.json,22,11,47,10,18.5214,0.0,16.463,OPTIMAL
+awad_dfngwin,seed_awad_dfngwin_nf10.json,23,11,47,10,0.4125,0.00033586266948637327,60.724,TIME_LIMIT(次佳解)
+awad_dfngwin,seed_awad_dfngwin_nf10.json,24,11,47,10,9.4669,0.00024630204841212305,60.15,TIME_LIMIT(次佳解)
+awad_dfngwin,seed_awad_dfngwin_nf10.json,25,11,47,10,9.4669,0.00024630204841212305,60.372,TIME_LIMIT(次佳解)
+awad_dfngwin,seed_awad_dfngwin_nf10.json,26,11,47,10,9.4669,0.00024630204841212305,60.14,TIME_LIMIT(次佳解)
+awad_dfngwin,seed_awad_dfngwin_nf10.json,27,11,47,10,0.4237,0.00022393351662714278,60.163,TIME_LIMIT(次佳解)
+awad_dfngwin,seed_awad_dfngwin_nf10.json,28,11,47,10,18.5214,0.0,10.366,OPTIMAL
+awad_dfngwin,seed_awad_dfngwin_nf10.json,29,11,47,10,9.4669,0.000123151024205906,60.148,TIME_LIMIT(次佳解)
+awad_dfngwin,seed_awad_dfngwin_nf10.json,30,11,47,10,9.4669,0.00012315102420621708,60.094,TIME_LIMIT(次佳解)

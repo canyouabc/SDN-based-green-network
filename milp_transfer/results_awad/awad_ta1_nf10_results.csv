@@ -1,0 +1,11 @@
+topo,seed_file,batch,n_switches,n_links,n_flows,energy_saving_percent,mip_gap,solve_time_sec,status
+awad_ta1,seed_awad_ta1_nf10.json,21,24,51,10,41.7576,8.796966024165445e-05,2.818,OPTIMAL
+awad_ta1,seed_awad_ta1_nf10.json,22,24,51,10,37.5916,8.209731268163836e-05,3.214,OPTIMAL
+awad_ta1,seed_awad_ta1_nf10.json,23,24,51,10,37.5916,8.209731268143096e-05,2.71,OPTIMAL
+awad_ta1,seed_awad_ta1_nf10.json,24,24,51,10,41.7525,8.796192226112781e-05,4.009,OPTIMAL
+awad_ta1,seed_awad_ta1_nf10.json,25,24,51,10,33.4307,9.406935476985275e-05,4.877,OPTIMAL
+awad_ta1,seed_awad_ta1_nf10.json,26,24,51,10,29.2749,7.24433533224498e-05,5.772,OPTIMAL
+awad_ta1,seed_awad_ta1_nf10.json,27,24,51,10,37.5916,8.209731268122356e-05,2.933,OPTIMAL
+awad_ta1,seed_awad_ta1_nf10.json,28,24,51,10,37.5916,8.209731268163836e-05,3.29,OPTIMAL
+awad_ta1,seed_awad_ta1_nf10.json,29,24,51,10,45.9083,9.471989222972535e-05,2.144,OPTIMAL
+awad_ta1,seed_awad_ta1_nf10.json,30,24,51,10,29.2698,7.243810566335025e-05,2.485,OPTIMAL

@@ -1,0 +1,11 @@
+topo,seed_file,batch,n_switches,n_links,n_flows,energy_saving_percent,mip_gap,solve_time_sec,status
+awad_diyuan,seed_awad_diyuan_nf10.json,21,11,42,10,0.3681,0.0002239335166272842,60.446,TIME_LIMIT(次佳解)
+awad_diyuan,seed_awad_diyuan_nf10.json,22,11,42,10,18.4759,0.0,25.422,OPTIMAL
+awad_diyuan,seed_awad_diyuan_nf10.json,23,11,42,10,0.357,0.0003358626694862319,60.203,TIME_LIMIT(次佳解)
+awad_diyuan,seed_awad_diyuan_nf10.json,24,11,42,10,9.4164,0.0002463020484119675,60.229,TIME_LIMIT(次佳解)
+awad_diyuan,seed_awad_diyuan_nf10.json,25,11,42,10,9.4164,0.00024630204841212305,60.095,TIME_LIMIT(次佳解)
+awad_diyuan,seed_awad_diyuan_nf10.json,26,11,42,10,9.4164,0.00024630204841212305,60.143,TIME_LIMIT(次佳解)
+awad_diyuan,seed_awad_diyuan_nf10.json,27,11,42,10,0.3681,0.0002239335166270014,60.101,TIME_LIMIT(次佳解)
+awad_diyuan,seed_awad_diyuan_nf10.json,28,11,42,10,18.4759,0.0,12.669,OPTIMAL
+awad_diyuan,seed_awad_diyuan_nf10.json,29,11,42,10,9.4164,0.000123151024205906,60.117,TIME_LIMIT(次佳解)
+awad_diyuan,seed_awad_diyuan_nf10.json,30,11,42,10,9.4164,0.00012315102420606153,60.069,TIME_LIMIT(次佳解)

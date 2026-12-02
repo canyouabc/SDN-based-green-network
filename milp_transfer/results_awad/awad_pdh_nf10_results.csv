@@ -1,0 +1,11 @@
+topo,seed_file,batch,n_switches,n_links,n_flows,energy_saving_percent,mip_gap,solve_time_sec,status
+awad_pdh,seed_awad_pdh_nf10.json,21,11,34,10,0.2791,0.00011196675831357139,60.346,TIME_LIMIT(次佳解)
+awad_pdh,seed_awad_pdh_nf10.json,22,11,34,10,18.4031,0.0,5.901,OPTIMAL
+awad_pdh,seed_awad_pdh_nf10.json,23,11,34,10,0.268,0.00022390844632410746,60.352,TIME_LIMIT(次佳解)
+awad_pdh,seed_awad_pdh_nf10.json,24,11,34,10,9.3355,0.0,28.076,OPTIMAL
+awad_pdh,seed_awad_pdh_nf10.json,25,11,34,10,9.3355,0.0,41.309,OPTIMAL
+awad_pdh,seed_awad_pdh_nf10.json,26,11,34,10,9.3355,0.0,16.975,OPTIMAL
+awad_pdh,seed_awad_pdh_nf10.json,27,11,34,10,0.2791,0.0,23.513,OPTIMAL
+awad_pdh,seed_awad_pdh_nf10.json,28,11,34,10,18.4031,0.0,3.395,OPTIMAL
+awad_pdh,seed_awad_pdh_nf10.json,29,11,34,10,9.3355,0.0,22.437,OPTIMAL
+awad_pdh,seed_awad_pdh_nf10.json,30,11,34,10,9.3355,0.0,16.15,OPTIMAL

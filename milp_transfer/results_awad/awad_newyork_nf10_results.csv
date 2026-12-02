@@ -1,0 +1,11 @@
+topo,seed_file,batch,n_switches,n_links,n_flows,energy_saving_percent,mip_gap,solve_time_sec,status
+awad_newyork,seed_awad_newyork_nf10.json,21,16,49,10,31.4395,0.0,4.895,OPTIMAL
+awad_newyork,seed_awad_newyork_nf10.json,22,16,49,10,25.1977,0.0,6.669,OPTIMAL
+awad_newyork,seed_awad_newyork_nf10.json,23,16,49,10,31.4318,0.0,3.423,OPTIMAL
+awad_newyork,seed_awad_newyork_nf10.json,24,16,49,10,25.2053,0.0,4.212,OPTIMAL
+awad_newyork,seed_awad_newyork_nf10.json,25,16,49,10,25.1977,0.0,10.316,OPTIMAL
+awad_newyork,seed_awad_newyork_nf10.json,26,16,49,10,18.9712,9.47378393458305e-05,9.172,OPTIMAL
+awad_newyork,seed_awad_newyork_nf10.json,27,16,49,10,18.9712,9.47378393458305e-05,5.469,OPTIMAL
+awad_newyork,seed_awad_newyork_nf10.json,28,16,49,10,25.1977,0.0,30.873,OPTIMAL
+awad_newyork,seed_awad_newyork_nf10.json,29,16,49,10,25.2053,0.0,1.792,OPTIMAL
+awad_newyork,seed_awad_newyork_nf10.json,30,16,49,10,31.4318,0.0,4.624,OPTIMAL
