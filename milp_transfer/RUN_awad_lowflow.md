@@ -1,5 +1,26 @@
 # Awad 2016 的 6 個 SNDlib 拓樸：Gurobi 快照實驗（2026-12-03）
 
+## ⚠ 2026-12-03 更新：改成只跑 10 條流量，6 個拓樸平行跑
+
+原本的 360 題太久了，長條圖只需要 10 條流量，每個拓樸 10 題，共 60 題。
+
+1. **先停掉**正在跑的指令（按 Ctrl+C）。`results_awad/` 裡已經寫出的 CSV 留著，不用刪。
+2. `git pull` 拿到新的 seed 檔：`seed_awad_<拓樸>_nf10.json`。
+   - batch_id 是 21～30，和原本 360 題版的編號相同，batch 裡也有 `nf`、`run`。
+3. 在 `milp_transfer/` 底下用 PowerShell 執行下面這行，會開 6 個視窗同時跑：
+
+```
+foreach ($t in 'pdh','diyuan','dfngwin','newyork','ta1','india35') { Start-Process python -ArgumentList "milp_energy_saving.py --topo awad_$t --seed-path seed_awad_${t}_nf10.json --all-batches --time-limit 60 --csv-out results_awad/awad_${t}_nf10_results.csv --paths-out results_awad/awad_${t}_nf10_paths.jsonl" }
+```
+
+- 預估時間：最慢的是 11 節點的小拓樸，最壞 10 題 × 60 秒，所以大約 10～15 分鐘。6 個視窗同時跑，Gurobi 會互相搶 CPU，可能再慢一點。
+- 6 個視窗都關掉，就表示跑完了。
+- 跑完後照最後一段 push 回來。`*_nf10_*` 和舊的部分結果都要一起 push。
+
+---
+
+以下是原本的 360 題版本，留作紀錄，**不用再跑**。
+
 ## 這批實驗要做什麼
 
 這批要算的是 `ESP論文研究/notes/Q1_圖表/圖組_ESP` 那組圖缺的 MILP 最佳解，當作圖上的天花板。
