@@ -1,0 +1,5407 @@
+{
+ "source": "Awad 2016 SNDlib dfn-gwin；esp_lowflow_raw.py 同一批流量（random.Random(run)，U[50,200] Mbps）",
+ "num_hosts": 11,
+ "num_batches": 60,
+ "batches": [
+  {
+   "batch_id": 1,
+   "nf": 3,
+   "run": 0,
+   "flows": [
+    {
+     "interval": 0.0,
+     "src": "h7",
+     "dst": "h11",
+     "bw_mbps": 110.74012061756214
+    },
+    {
+     "interval": 0.0,
+     "src": "h1",
+     "dst": "h5",
+     "bw_mbps": 167.5697883552159
+    },
+    {
+     "interval": 0.0,
+     "src": "h9",
+     "dst": "h8",
+     "bw_mbps": 95.49690891183911
+    }
+   ]
+  },
+  {
+   "batch_id": 2,
+   "nf": 3,
+   "run": 1,
+   "flows": [
+    {
+     "interval": 0.0,
+     "src": "h3",
+     "dst": "h10",
+     "bw_mbps": 164.14436673688635
+    },
+    {
+     "interval": 0.0,
+     "src": "h2",
+     "dst": "h5",
+     "bw_mbps": 120.83678653641749
+    },
+    {
+     "interval": 0.0,
+     "src": "h2",
+     "dst": "h8",
+     "bw_mbps": 106.94228349855916
+    }
+   ]
+  },
+  {
+   "batch_id": 3,
+   "nf": 3,
+   "run": 2,
+   "flows": [
+    {
+     "interval": 0.0,
+     "src": "h1",
+     "dst": "h2",
+     "bw_mbps": 87.73749463924486
+    },
+    {
+     "interval": 0.0,
+     "src": "h2",
+     "dst": "h6",
+     "bw_mbps": 81.83282160029009
+    },
+    {
+     "interval": 0.0,
+     "src": "h3",
+     "dst": "h5",
+     "bw_mbps": 55.360166260455564
+    }
+   ]
+  },
+  {
+   "batch_id": 4,
+   "nf": 3,
+   "run": 3,
+   "flows": [
+    {
+     "interval": 0.0,
+     "src": "h4",
+     "dst": "h10",
+     "bw_mbps": 121.10803048206898
+    },
+    {
+     "interval": 0.0,
+     "src": "h9",
+     "dst": "h3",
+     "bw_mbps": 137.1278126525084
+    },
+    {
+     "interval": 0.0,
+     "src": "h6",
+     "dst": "h10",
+     "bw_mbps": 140.83992952089903
+    }
+   ]
+  },
+  {
+   "batch_id": 5,
+   "nf": 3,
+   "run": 4,
+   "flows": [
+    {
+     "interval": 0.0,
+     "src": "h4",
+     "dst": "h5",
+     "bw_mbps": 63.51503662748086
+    },
+    {
+     "interval": 0.0,
+     "src": "h2",
+     "dst": "h7",
+     "bw_mbps": 52.97257647096105
+    },
+    {
+     "interval": 0.0,
+     "src": "h8",
+     "dst": "h3",
+     "bw_mbps": 132.41027733455044
+    }
+   ]
+  },
+  {
+   "batch_id": 6,
+   "nf": 3,
+   "run": 5,
+   "flows": [
+    {
+     "interval": 0.0,
+     "src": "h10",
+     "dst": "h5",
+     "bw_mbps": 166.39378511535753
+    },
+    {
+     "interval": 0.0,
+     "src": "h6",
+     "dst": "h9",
+     "bw_mbps": 87.35789840926367
+    },
+    {
+     "interval": 0.0,
+     "src": "h1",
+     "dst": "h8",
+     "bw_mbps": 57.77798805486465
+    }
+   ]
+  },
+  {
+   "batch_id": 7,
+   "nf": 3,
+   "run": 6,
+   "flows": [
+    {
+     "interval": 0.0,
+     "src": "h10",
+     "dst": "h2",
+     "bw_mbps": 71.83670252131509
+    },
+    {
+     "interval": 0.0,
+     "src": "h8",
+     "dst": "h5",
+     "bw_mbps": 137.97266312344473
+    },
+    {
+     "interval": 0.0,
+     "src": "h1",
+     "dst": "h11",
+     "bw_mbps": 194.82766586512025
+    }
+   ]
+  },
+  {
+   "batch_id": 8,
+   "nf": 3,
+   "run": 7,
+   "flows": [
+    {
+     "interval": 0.0,
+     "src": "h6",
+     "dst": "h3",
+     "bw_mbps": 64.11950629095239
+    },
+    {
+     "interval": 0.0,
+     "src": "h7",
+     "dst": "h1",
+     "bw_mbps": 137.41820088550327
+    },
+    {
+     "interval": 0.0,
+     "src": "h2",
+     "dst": "h9",
+     "bw_mbps": 186.45560947146535
+    }
+   ]
+  },
+  {
+   "batch_id": 9,
+   "nf": 3,
+   "run": 8,
+   "flows": [
+    {
+     "interval": 0.0,
+     "src": "h4",
+     "dst": "h6",
+     "bw_mbps": 62.777790207612895
+    },
+    {
+     "interval": 0.0,
+     "src": "h7",
+     "dst": "h3",
+     "bw_mbps": 87.11614773936276
+    },
+    {
+     "interval": 0.0,
+     "src": "h4",
+     "dst": "h1",
+     "bw_mbps": 199.86928087438685
+    }
+   ]
+  },
+  {
+   "batch_id": 10,
+   "nf": 3,
+   "run": 9,
+   "flows": [
+    {
+     "interval": 0.0,
+     "src": "h8",
+     "dst": "h10",
+     "bw_mbps": 179.9842774979512
+    },
+    {
+     "interval": 0.0,
+     "src": "h6",
+     "dst": "h5",
+     "bw_mbps": 50.9652581121685
+    },
+    {
+     "interval": 0.0,
+     "src": "h3",
+     "dst": "h11",
+     "bw_mbps": 125.41731200783126
+    }
+   ]
+  },
+  {
+   "batch_id": 11,
+   "nf": 5,
+   "run": 0,
+   "flows": [
+    {
+     "interval": 0.0,
+     "src": "h7",
+     "dst": "h11",
+     "bw_mbps": 137.50730591825467
+    },
+    {
+     "interval": 0.0,
+     "src": "h1",
+     "dst": "h5",
+     "bw_mbps": 186.21693277930027
+    },
+    {
+     "interval": 0.0,
+     "src": "h9",
+     "dst": "h8",
+     "bw_mbps": 125.70302837260854
+    },
+    {
+     "interval": 0.0,
+     "src": "h7",
+     "dst": "h5",
+     "bw_mbps": 92.27567665995556
+    },
+    {
+     "interval": 0.0,
+     "src": "h8",
+     "dst": "h6",
+     "bw_mbps": 163.3706306235836
+    }
+   ]
+  },
+  {
+   "batch_id": 12,
+   "nf": 5,
+   "run": 1,
+   "flows": [
+    {
+     "interval": 0.0,
+     "src": "h3",
+     "dst": "h10",
+     "bw_mbps": 168.30850267032696
+    },
+    {
+     "interval": 0.0,
+     "src": "h2",
+     "dst": "h5",
+     "bw_mbps": 64.07893801613524
+    },
+    {
+     "interval": 0.0,
+     "src": "h2",
+     "dst": "h8",
+     "bw_mbps": 54.25212147830095
+    },
+    {
+     "interval": 0.0,
+     "src": "h8",
+     "dst": "h11",
+     "bw_mbps": 175.36476558798046
+    },
+    {
+     "interval": 0.0,
+     "src": "h11",
+     "dst": "h7",
+     "bw_mbps": 114.91506018575801
+    }
+   ]
+  },
+  {
+   "batch_id": 13,
+   "nf": 5,
+   "run": 2,
+   "flows": [
+    {
+     "interval": 0.0,
+     "src": "h1",
+     "dst": "h2",
+     "bw_mbps": 55.360166260455564
+    },
+    {
+     "interval": 0.0,
+     "src": "h2",
+     "dst": "h6",
+     "bw_mbps": 152.1869277488994
+    },
+    {
+     "interval": 0.0,
+     "src": "h3",
+     "dst": "h5",
+     "bw_mbps": 199.95781939179037
+    },
+    {
+     "interval": 0.0,
+     "src": "h5",
+     "dst": "h10",
+     "bw_mbps": 145.77070071570404
+    },
+    {
+     "interval": 0.0,
+     "src": "h4",
+     "dst": "h10",
+     "bw_mbps": 170.55041647294024
+    }
+   ]
+  },
+  {
+   "batch_id": 14,
+   "nf": 5,
+   "run": 3,
+   "flows": [
+    {
+     "interval": 0.0,
+     "src": "h4",
+     "dst": "h10",
+     "bw_mbps": 51.97519873323112
+    },
+    {
+     "interval": 0.0,
+     "src": "h9",
+     "dst": "h3",
+     "bw_mbps": 175.620362314469
+    },
+    {
+     "interval": 0.0,
+     "src": "h6",
+     "dst": "h10",
+     "bw_mbps": 88.90310214920115
+    },
+    {
+     "interval": 0.0,
+     "src": "h8",
+     "dst": "h10",
+     "bw_mbps": 85.14964415700446
+    },
+    {
+     "interval": 0.0,
+     "src": "h2",
+     "dst": "h10",
+     "bw_mbps": 199.3467253265694
+    }
+   ]
+  },
+  {
+   "batch_id": 15,
+   "nf": 5,
+   "run": 4,
+   "flows": [
+    {
+     "interval": 0.0,
+     "src": "h4",
+     "dst": "h5",
+     "bw_mbps": 132.41027733455044
+    },
+    {
+     "interval": 0.0,
+     "src": "h2",
+     "dst": "h7",
+     "bw_mbps": 93.40636260858066
+    },
+    {
+     "interval": 0.0,
+     "src": "h8",
+     "dst": "h3",
+     "bw_mbps": 198.5037238506555
+    },
+    {
+     "interval": 0.0,
+     "src": "h2",
+     "dst": "h11",
+     "bw_mbps": 58.82705847389418
+    },
+    {
+     "interval": 0.0,
+     "src": "h1",
+     "dst": "h7",
+     "bw_mbps": 128.0508904196471
+    }
+   ]
+  },
+  {
+   "batch_id": 16,
+   "nf": 5,
+   "run": 5,
+   "flows": [
+    {
+     "interval": 0.0,
+     "src": "h10",
+     "dst": "h5",
+     "bw_mbps": 105.76900333434608
+    },
+    {
+     "interval": 0.0,
+     "src": "h6",
+     "dst": "h9",
+     "bw_mbps": 180.2668186797643
+    },
+    {
+     "interval": 0.0,
+     "src": "h1",
+     "dst": "h8",
+     "bw_mbps": 107.11368755671478
+    },
+    {
+     "interval": 0.0,
+     "src": "h4",
+     "dst": "h1",
+     "bw_mbps": 65.29616032608732
+    },
+    {
+     "interval": 0.0,
+     "src": "h3",
+     "dst": "h2",
+     "bw_mbps": 87.399607166403
+    }
+   ]
+  },
+  {
+   "batch_id": 17,
+   "nf": 5,
+   "run": 6,
+   "flows": [
+    {
+     "interval": 0.0,
+     "src": "h10",
+     "dst": "h2",
+     "bw_mbps": 97.9078502619339
+    },
+    {
+     "interval": 0.0,
+     "src": "h8",
+     "dst": "h5",
+     "bw_mbps": 53.283470056241086
+    },
+    {
+     "interval": 0.0,
+     "src": "h1",
+     "dst": "h11",
+     "bw_mbps": 123.32619071220847
+    },
+    {
+     "interval": 0.0,
+     "src": "h3",
+     "dst": "h10",
+     "bw_mbps": 79.71603802944514
+    },
+    {
+     "interval": 0.0,
+     "src": "h8",
+     "dst": "h6",
+     "bw_mbps": 180.87609270290258
+    }
+   ]
+  },
+  {
+   "batch_id": 18,
+   "nf": 5,
+   "run": 7,
+   "flows": [
+    {
+     "interval": 0.0,
+     "src": "h6",
+     "dst": "h3",
+     "bw_mbps": 186.45560947146535
+    },
+    {
+     "interval": 0.0,
+     "src": "h7",
+     "dst": "h1",
+     "bw_mbps": 82.20472712534925
+    },
+    {
+     "interval": 0.0,
+     "src": "h2",
+     "dst": "h9",
+     "bw_mbps": 62.89208505337575
+    },
+    {
+     "interval": 0.0,
+     "src": "h2",
+     "dst": "h6",
+     "bw_mbps": 112.72582270561392
+    },
+    {
+     "interval": 0.0,
+     "src": "h10",
+     "dst": "h1",
+     "bw_mbps": 86.09945001905376
+    }
+   ]
+  },
+  {
+   "batch_id": 19,
+   "nf": 5,
+   "run": 8,
+   "flows": [
+    {
+     "interval": 0.0,
+     "src": "h4",
+     "dst": "h6",
+     "bw_mbps": 81.40964478333692
+    },
+    {
+     "interval": 0.0,
+     "src": "h7",
+     "dst": "h3",
+     "bw_mbps": 146.28026526081607
+    },
+    {
+     "interval": 0.0,
+     "src": "h4",
+     "dst": "h1",
+     "bw_mbps": 118.8700644158595
+    },
+    {
+     "interval": 0.0,
+     "src": "h2",
+     "dst": "h3",
+     "bw_mbps": 117.96986467072142
+    },
+    {
+     "interval": 0.0,
+     "src": "h4",
+     "dst": "h9",
+     "bw_mbps": 124.24740408337665
+    }
+   ]
+  },
+  {
+   "batch_id": 20,
+   "nf": 5,
+   "run": 9,
+   "flows": [
+    {
+     "interval": 0.0,
+     "src": "h8",
+     "dst": "h10",
+     "bw_mbps": 119.55823030132574
+    },
+    {
+     "interval": 0.0,
+     "src": "h6",
+     "dst": "h5",
+     "bw_mbps": 140.70482337565866
+    },
+    {
+     "interval": 0.0,
+     "src": "h3",
+     "dst": "h11",
+     "bw_mbps": 100.10360131517476
+    },
+    {
+     "interval": 0.0,
+     "src": "h11",
+     "dst": "h1",
+     "bw_mbps": 190.4578800685518
+    },
+    {
+     "interval": 0.0,
+     "src": "h6",
+     "dst": "h9",
+     "bw_mbps": 155.01474481921167
+    }
+   ]
+  },
+  {
+   "batch_id": 21,
+   "nf": 10,
+   "run": 0,
+   "flows": [
+    {
+     "interval": 0.0,
+     "src": "h7",
+     "dst": "h11",
+     "bw_mbps": 197.41782140564797
+    },
+    {
+     "interval": 0.0,
+     "src": "h1",
+     "dst": "h5",
+     "bw_mbps": 171.53258539948843
+    },
+    {
+     "interval": 0.0,
+     "src": "h9",
+     "dst": "h8",
+     "bw_mbps": 185.3248925659374
+    },
+    {
+     "interval": 0.0,
+     "src": "h7",
+     "dst": "h5",
+     "bw_mbps": 96.52213539789989
+    },
+    {
+     "interval": 0.0,
+     "src": "h8",
+     "dst": "h6",
+     "bw_mbps": 159.4747622390193
+    },
+    {
+     "interval": 0.0,
+     "src": "h10",
+     "dst": "h4",
+     "bw_mbps": 184.825743195199
+    },
+    {
+     "interval": 0.0,
+     "src": "h9",
+     "dst": "h3",
+     "bw_mbps": 152.5975897873162
+    },
+    {
+     "interval": 0.0,
+     "src": "h5",
+     "dst": "h3",
+     "bw_mbps": 120.821407317907
+    },
+    {
+     "interval": 0.0,
+     "src": "h2",
+     "dst": "h10",
+     "bw_mbps": 65.10518121025487
+    },
+    {
+     "interval": 0.0,
+     "src": "h5",
+     "dst": "h9",
+     "bw_mbps": 115.12577531806755
+    }
+   ]
+  },
+  {
+   "batch_id": 22,
+   "nf": 10,
+   "run": 1,
+   "flows": [
+    {
+     "interval": 0.0,
+     "src": "h3",
+     "dst": "h10",
+     "bw_mbps": 158.2310048511174
+    },
+    {
+     "interval": 0.0,
+     "src": "h2",
+     "dst": "h5",
+     "bw_mbps": 84.31433319056791
+    },
+    {
+     "interval": 0.0,
+     "src": "h2",
+     "dst": "h8",
+     "bw_mbps": 191.79060433308834
+    },
+    {
+     "interval": 0.0,
+     "src": "h8",
+     "dst": "h11",
+     "bw_mbps": 185.21411864172254
+    },
+    {
+     "interval": 0.0,
+     "src": "h11",
+     "dst": "h7",
+     "bw_mbps": 54.58849745503303
+    },
+    {
+     "interval": 0.0,
+     "src": "h4",
+     "dst": "h2",
+     "bw_mbps": 53.81687914901912
+    },
+    {
+     "interval": 0.0,
+     "src": "h8",
+     "dst": "h1",
+     "bw_mbps": 131.21187091902448
+    },
+    {
+     "interval": 0.0,
+     "src": "h7",
+     "dst": "h11",
+     "bw_mbps": 190.87237441677658
+    },
+    {
+     "interval": 0.0,
+     "src": "h10",
+     "dst": "h1",
+     "bw_mbps": 107.18063565323186
+    },
+    {
+     "interval": 0.0,
+     "src": "h8",
+     "dst": "h5",
+     "bw_mbps": 82.48990956959202
+    }
+   ]
+  },
+  {
+   "batch_id": 23,
+   "nf": 10,
+   "run": 2,
+   "flows": [
+    {
+     "interval": 0.0,
+     "src": "h1",
+     "dst": "h2",
+     "bw_mbps": 125.31009383675539
+    },
+    {
+     "interval": 0.0,
+     "src": "h2",
+     "dst": "h6",
+     "bw_mbps": 185.18116962454206
+    },
+    {
+     "interval": 0.0,
+     "src": "h3",
+     "dst": "h5",
+     "bw_mbps": 180.65494525519557
+    },
+    {
+     "interval": 0.0,
+     "src": "h5",
+     "dst": "h10",
+     "bw_mbps": 104.60216417710541
+    },
+    {
+     "interval": 0.0,
+     "src": "h4",
+     "dst": "h10",
+     "bw_mbps": 189.77698309548026
+    },
+    {
+     "interval": 0.0,
+     "src": "h1",
+     "dst": "h10",
+     "bw_mbps": 186.16251652689454
+    },
+    {
+     "interval": 0.0,
+     "src": "h11",
+     "dst": "h3",
+     "bw_mbps": 113.5416454357536
+    },
+    {
+     "interval": 0.0,
+     "src": "h7",
+     "dst": "h11",
+     "bw_mbps": 182.60968498038437
+    },
+    {
+     "interval": 0.0,
+     "src": "h9",
+     "dst": "h6",
+     "bw_mbps": 74.6732636099797
+    },
+    {
+     "interval": 0.0,
+     "src": "h9",
+     "dst": "h8",
+     "bw_mbps": 76.61546532376491
+    }
+   ]
+  },
+  {
+   "batch_id": 24,
+   "nf": 10,
+   "run": 3,
+   "flows": [
+    {
+     "interval": 0.0,
+     "src": "h4",
+     "dst": "h10",
+     "bw_mbps": 109.57018655434413
+    },
+    {
+     "interval": 0.0,
+     "src": "h9",
+     "dst": "h3",
+     "bw_mbps": 179.15331626379836
+    },
+    {
+     "interval": 0.0,
+     "src": "h6",
+     "dst": "h10",
+     "bw_mbps": 84.78830080650074
+    },
+    {
+     "interval": 0.0,
+     "src": "h8",
+     "dst": "h10",
+     "bw_mbps": 72.74335645293291
+    },
+    {
+     "interval": 0.0,
+     "src": "h2",
+     "dst": "h10",
+     "bw_mbps": 188.87532076595113
+    },
+    {
+     "interval": 0.0,
+     "src": "h1",
+     "dst": "h8",
+     "bw_mbps": 108.49050813308193
+    },
+    {
+     "interval": 0.0,
+     "src": "h5",
+     "dst": "h9",
+     "bw_mbps": 52.27201059990913
+    },
+    {
+     "interval": 0.0,
+     "src": "h4",
+     "dst": "h11",
+     "bw_mbps": 166.58520221415694
+    },
+    {
+     "interval": 0.0,
+     "src": "h8",
+     "dst": "h9",
+     "bw_mbps": 73.90999096434217
+    },
+    {
+     "interval": 0.0,
+     "src": "h9",
+     "dst": "h8",
+     "bw_mbps": 193.6245608230303
+    }
+   ]
+  },
+  {
+   "batch_id": 25,
+   "nf": 10,
+   "run": 4,
+   "flows": [
+    {
+     "interval": 0.0,
+     "src": "h4",
+     "dst": "h5",
+     "bw_mbps": 89.25793679177809
+    },
+    {
+     "interval": 0.0,
+     "src": "h2",
+     "dst": "h7",
+     "bw_mbps": 191.44390403569747
+    },
+    {
+     "interval": 0.0,
+     "src": "h8",
+     "dst": "h3",
+     "bw_mbps": 53.845952260032334
+    },
+    {
+     "interval": 0.0,
+     "src": "h2",
+     "dst": "h11",
+     "bw_mbps": 146.10329621283597
+    },
+    {
+     "interval": 0.0,
+     "src": "h1",
+     "dst": "h7",
+     "bw_mbps": 89.03812259485704
+    },
+    {
+     "interval": 0.0,
+     "src": "h9",
+     "dst": "h5",
+     "bw_mbps": 90.76216316979634
+    },
+    {
+     "interval": 0.0,
+     "src": "h1",
+     "dst": "h4",
+     "bw_mbps": 74.72273891029874
+    },
+    {
+     "interval": 0.0,
+     "src": "h9",
+     "dst": "h11",
+     "bw_mbps": 93.44610381160929
+    },
+    {
+     "interval": 0.0,
+     "src": "h6",
+     "dst": "h5",
+     "bw_mbps": 180.09824797350322
+    },
+    {
+     "interval": 0.0,
+     "src": "h3",
+     "dst": "h2",
+     "bw_mbps": 194.1384444251452
+    }
+   ]
+  },
+  {
+   "batch_id": 26,
+   "nf": 10,
+   "run": 5,
+   "flows": [
+    {
+     "interval": 0.0,
+     "src": "h10",
+     "dst": "h5",
+     "bw_mbps": 111.2226582461771
+    },
+    {
+     "interval": 0.0,
+     "src": "h6",
+     "dst": "h9",
+     "bw_mbps": 77.3113495666668
+    },
+    {
+     "interval": 0.0,
+     "src": "h1",
+     "dst": "h8",
+     "bw_mbps": 180.11886414035274
+    },
+    {
+     "interval": 0.0,
+     "src": "h4",
+     "dst": "h1",
+     "bw_mbps": 108.41559673801535
+    },
+    {
+     "interval": 0.0,
+     "src": "h3",
+     "dst": "h2",
+     "bw_mbps": 164.2888141391579
+    },
+    {
+     "interval": 0.0,
+     "src": "h6",
+     "dst": "h8",
+     "bw_mbps": 60.78976035725408
+    },
+    {
+     "interval": 0.0,
+     "src": "h4",
+     "dst": "h7",
+     "bw_mbps": 142.68892774446218
+    },
+    {
+     "interval": 0.0,
+     "src": "h9",
+     "dst": "h2",
+     "bw_mbps": 116.72535292062821
+    },
+    {
+     "interval": 0.0,
+     "src": "h10",
+     "dst": "h4",
+     "bw_mbps": 69.8361281325387
+    },
+    {
+     "interval": 0.0,
+     "src": "h1",
+     "dst": "h4",
+     "bw_mbps": 195.85059345298046
+    }
+   ]
+  },
+  {
+   "batch_id": 27,
+   "nf": 10,
+   "run": 6,
+   "flows": [
+    {
+     "interval": 0.0,
+     "src": "h10",
+     "dst": "h2",
+     "bw_mbps": 78.9477313646131
+    },
+    {
+     "interval": 0.0,
+     "src": "h8",
+     "dst": "h5",
+     "bw_mbps": 133.04227482474263
+    },
+    {
+     "interval": 0.0,
+     "src": "h1",
+     "dst": "h11",
+     "bw_mbps": 170.768607477346
+    },
+    {
+     "interval": 0.0,
+     "src": "h3",
+     "dst": "h10",
+     "bw_mbps": 89.8281581657753
+    },
+    {
+     "interval": 0.0,
+     "src": "h8",
+     "dst": "h6",
+     "bw_mbps": 170.50479644169698
+    },
+    {
+     "interval": 0.0,
+     "src": "h6",
+     "dst": "h1",
+     "bw_mbps": 152.85348231506612
+    },
+    {
+     "interval": 0.0,
+     "src": "h5",
+     "dst": "h8",
+     "bw_mbps": 176.64234871942475
+    },
+    {
+     "interval": 0.0,
+     "src": "h4",
+     "dst": "h7",
+     "bw_mbps": 100.33730267387214
+    },
+    {
+     "interval": 0.0,
+     "src": "h9",
+     "dst": "h11",
+     "bw_mbps": 63.97018882871484
+    },
+    {
+     "interval": 0.0,
+     "src": "h11",
+     "dst": "h2",
+     "bw_mbps": 170.04240797081388
+    }
+   ]
+  },
+  {
+   "batch_id": 28,
+   "nf": 10,
+   "run": 7,
+   "flows": [
+    {
+     "interval": 0.0,
+     "src": "h6",
+     "dst": "h3",
+     "bw_mbps": 113.67787837137709
+    },
+    {
+     "interval": 0.0,
+     "src": "h7",
+     "dst": "h1",
+     "bw_mbps": 174.0278187008057
+    },
+    {
+     "interval": 0.0,
+     "src": "h2",
+     "dst": "h9",
+     "bw_mbps": 68.57029417244684
+    },
+    {
+     "interval": 0.0,
+     "src": "h2",
+     "dst": "h6",
+     "bw_mbps": 83.48584469105218
+    },
+    {
+     "interval": 0.0,
+     "src": "h10",
+     "dst": "h1",
+     "bw_mbps": 144.11498336083838
+    },
+    {
+     "interval": 0.0,
+     "src": "h9",
+     "dst": "h4",
+     "bw_mbps": 192.15634136855084
+    },
+    {
+     "interval": 0.0,
+     "src": "h1",
+     "dst": "h2",
+     "bw_mbps": 136.5654422926248
+    },
+    {
+     "interval": 0.0,
+     "src": "h7",
+     "dst": "h11",
+     "bw_mbps": 109.50207119761703
+    },
+    {
+     "interval": 0.0,
+     "src": "h2",
+     "dst": "h4",
+     "bw_mbps": 196.438265838938
+    },
+    {
+     "interval": 0.0,
+     "src": "h2",
+     "dst": "h9",
+     "bw_mbps": 56.987402092663444
+    }
+   ]
+  },
+  {
+   "batch_id": 29,
+   "nf": 10,
+   "run": 8,
+   "flows": [
+    {
+     "interval": 0.0,
+     "src": "h4",
+     "dst": "h6",
+     "bw_mbps": 78.83462633640232
+    },
+    {
+     "interval": 0.0,
+     "src": "h7",
+     "dst": "h3",
+     "bw_mbps": 174.57819104494575
+    },
+    {
+     "interval": 0.0,
+     "src": "h4",
+     "dst": "h1",
+     "bw_mbps": 63.43484351608844
+    },
+    {
+     "interval": 0.0,
+     "src": "h2",
+     "dst": "h3",
+     "bw_mbps": 85.1274439234558
+    },
+    {
+     "interval": 0.0,
+     "src": "h4",
+     "dst": "h9",
+     "bw_mbps": 52.99869593362712
+    },
+    {
+     "interval": 0.0,
+     "src": "h4",
+     "dst": "h7",
+     "bw_mbps": 90.01511915047968
+    },
+    {
+     "interval": 0.0,
+     "src": "h11",
+     "dst": "h1",
+     "bw_mbps": 111.14957944414357
+    },
+    {
+     "interval": 0.0,
+     "src": "h8",
+     "dst": "h11",
+     "bw_mbps": 185.30964506174425
+    },
+    {
+     "interval": 0.0,
+     "src": "h8",
+     "dst": "h7",
+     "bw_mbps": 106.86131312623836
+    },
+    {
+     "interval": 0.0,
+     "src": "h8",
+     "dst": "h10",
+     "bw_mbps": 67.05963909212
+    }
+   ]
+  },
+  {
+   "batch_id": 30,
+   "nf": 10,
+   "run": 9,
+   "flows": [
+    {
+     "interval": 0.0,
+     "src": "h8",
+     "dst": "h10",
+     "bw_mbps": 192.69067949622723
+    },
+    {
+     "interval": 0.0,
+     "src": "h6",
+     "dst": "h5",
+     "bw_mbps": 113.38800209442954
+    },
+    {
+     "interval": 0.0,
+     "src": "h3",
+     "dst": "h11",
+     "bw_mbps": 75.26419636385015
+    },
+    {
+     "interval": 0.0,
+     "src": "h11",
+     "dst": "h1",
+     "bw_mbps": 57.70010364534056
+    },
+    {
+     "interval": 0.0,
+     "src": "h6",
+     "dst": "h9",
+     "bw_mbps": 69.86383591547873
+    },
+    {
+     "interval": 0.0,
+     "src": "h8",
+     "dst": "h10",
+     "bw_mbps": 180.7588136834984
+    },
+    {
+     "interval": 0.0,
+     "src": "h2",
+     "dst": "h6",
+     "bw_mbps": 198.64753811481796
+    },
+    {
+     "interval": 0.0,
+     "src": "h9",
+     "dst": "h10",
+     "bw_mbps": 59.4991357336299
+    },
+    {
+     "interval": 0.0,
+     "src": "h1",
+     "dst": "h7",
+     "bw_mbps": 153.26611144505236
+    },
+    {
+     "interval": 0.0,
+     "src": "h3",
+     "dst": "h8",
+     "bw_mbps": 168.439240842419
+    }
+   ]
+  },
+  {
+   "batch_id": 31,
+   "nf": 15,
+   "run": 0,
+   "flows": [
+    {
+     "interval": 0.0,
+     "src": "h7",
+     "dst": "h11",
+     "bw_mbps": 115.12577531806755
+    },
+    {
+     "interval": 0.0,
+     "src": "h1",
+     "dst": "h5",
+     "bw_mbps": 141.63304601657023
+    },
+    {
+     "interval": 0.0,
+     "src": "h9",
+     "dst": "h8",
+     "bw_mbps": 186.95165798568473
+    },
+    {
+     "interval": 0.0,
+     "src": "h7",
+     "dst": "h5",
+     "bw_mbps": 194.99095516561383
+    },
+    {
+     "interval": 0.0,
+     "src": "h8",
+     "dst": "h6",
+     "bw_mbps": 121.55146648290756
+    },
+    {
+     "interval": 0.0,
+     "src": "h10",
+     "dst": "h4",
+     "bw_mbps": 179.796489165746
+    },
+    {
+     "interval": 0.0,
+     "src": "h9",
+     "dst": "h3",
+     "bw_mbps": 89.07384655879392
+    },
+    {
+     "interval": 0.0,
+     "src": "h5",
+     "dst": "h3",
+     "bw_mbps": 170.75417405195336
+    },
+    {
+     "interval": 0.0,
+     "src": "h2",
+     "dst": "h10",
+     "bw_mbps": 132.30489557533838
+    },
+    {
+     "interval": 0.0,
+     "src": "h5",
+     "dst": "h9",
+     "bw_mbps": 52.106255024602845
+    },
+    {
+     "interval": 0.0,
+     "src": "h10",
+     "dst": "h3",
+     "bw_mbps": 157.9557029605931
+    },
+    {
+     "interval": 0.0,
+     "src": "h5",
+     "dst": "h2",
+     "bw_mbps": 109.82353133364032
+    },
+    {
+     "interval": 0.0,
+     "src": "h2",
+     "dst": "h6",
+     "bw_mbps": 173.72674657223496
+    },
+    {
+     "interval": 0.0,
+     "src": "h8",
+     "dst": "h9",
+     "bw_mbps": 150.2229801847776
+    },
+    {
+     "interval": 0.0,
+     "src": "h2",
+     "dst": "h6",
+     "bw_mbps": 50.17142289716424
+    }
+   ]
+  },
+  {
+   "batch_id": 32,
+   "nf": 15,
+   "run": 1,
+   "flows": [
+    {
+     "interval": 0.0,
+     "src": "h3",
+     "dst": "h10",
+     "bw_mbps": 152.97257812686195
+    },
+    {
+     "interval": 0.0,
+     "src": "h2",
+     "dst": "h5",
+     "bw_mbps": 195.35609754411493
+    },
+    {
+     "interval": 0.0,
+     "src": "h2",
+     "dst": "h8",
+     "bw_mbps": 158.87789021697728
+    },
+    {
+     "interval": 0.0,
+     "src": "h8",
+     "dst": "h11",
+     "bw_mbps": 129.1444121543597
+    },
+    {
+     "interval": 0.0,
+     "src": "h11",
+     "dst": "h7",
+     "bw_mbps": 164.55514926972342
+    },
+    {
+     "interval": 0.0,
+     "src": "h4",
+     "dst": "h2",
+     "bw_mbps": 190.87505284228797
+    },
+    {
+     "interval": 0.0,
+     "src": "h8",
+     "dst": "h1",
+     "bw_mbps": 132.92893644394476
+    },
+    {
+     "interval": 0.0,
+     "src": "h7",
+     "dst": "h11",
+     "bw_mbps": 101.85506220631287
+    },
+    {
+     "interval": 0.0,
+     "src": "h10",
+     "dst": "h1",
+     "bw_mbps": 151.52728097749616
+    },
+    {
+     "interval": 0.0,
+     "src": "h8",
+     "dst": "h5",
+     "bw_mbps": 164.1421606312731
+    },
+    {
+     "interval": 0.0,
+     "src": "h4",
+     "dst": "h10",
+     "bw_mbps": 192.83666829367905
+    },
+    {
+     "interval": 0.0,
+     "src": "h2",
+     "dst": "h6",
+     "bw_mbps": 188.9759935678799
+    },
+    {
+     "interval": 0.0,
+     "src": "h1",
+     "dst": "h11",
+     "bw_mbps": 112.42699083415192
+    },
+    {
+     "interval": 0.0,
+     "src": "h1",
+     "dst": "h9",
+     "bw_mbps": 187.44047532579413
+    },
+    {
+     "interval": 0.0,
+     "src": "h1",
+     "dst": "h7",
+     "bw_mbps": 188.32828437048312
+    }
+   ]
+  },
+  {
+   "batch_id": 33,
+   "nf": 15,
+   "run": 2,
+   "flows": [
+    {
+     "interval": 0.0,
+     "src": "h1",
+     "dst": "h2",
+     "bw_mbps": 74.6732636099797
+    },
+    {
+     "interval": 0.0,
+     "src": "h2",
+     "dst": "h6",
+     "bw_mbps": 76.61546532376491
+    },
+    {
+     "interval": 0.0,
+     "src": "h3",
+     "dst": "h5",
+     "bw_mbps": 84.59040115459793
+    },
+    {
+     "interval": 0.0,
+     "src": "h5",
+     "dst": "h10",
+     "bw_mbps": 76.50799713113486
+    },
+    {
+     "interval": 0.0,
+     "src": "h4",
+     "dst": "h10",
+     "bw_mbps": 76.03831306475854
+    },
+    {
+     "interval": 0.0,
+     "src": "h1",
+     "dst": "h10",
+     "bw_mbps": 126.52500403324943
+    },
+    {
+     "interval": 0.0,
+     "src": "h11",
+     "dst": "h3",
+     "bw_mbps": 103.95371056946018
+    },
+    {
+     "interval": 0.0,
+     "src": "h7",
+     "dst": "h11",
+     "bw_mbps": 127.0606100646552
+    },
+    {
+     "interval": 0.0,
+     "src": "h9",
+     "dst": "h6",
+     "bw_mbps": 133.98354744372162
+    },
+    {
+     "interval": 0.0,
+     "src": "h9",
+     "dst": "h8",
+     "bw_mbps": 199.27665057804978
+    },
+    {
+     "interval": 0.0,
+     "src": "h9",
+     "dst": "h5",
+     "bw_mbps": 116.84564180310062
+    },
+    {
+     "interval": 0.0,
+     "src": "h1",
+     "dst": "h11",
+     "bw_mbps": 112.20064915836046
+    },
+    {
+     "interval": 0.0,
+     "src": "h6",
+     "dst": "h8",
+     "bw_mbps": 128.80485755196992
+    },
+    {
+     "interval": 0.0,
+     "src": "h6",
+     "dst": "h7",
+     "bw_mbps": 186.2717119189562
+    },
+    {
+     "interval": 0.0,
+     "src": "h7",
+     "dst": "h9",
+     "bw_mbps": 104.63832854078817
+    }
+   ]
+  },
+  {
+   "batch_id": 34,
+   "nf": 15,
+   "run": 3,
+   "flows": [
+    {
+     "interval": 0.0,
+     "src": "h4",
+     "dst": "h10",
+     "bw_mbps": 56.41835440091899
+    },
+    {
+     "interval": 0.0,
+     "src": "h9",
+     "dst": "h3",
+     "bw_mbps": 167.01147336253348
+    },
+    {
+     "interval": 0.0,
+     "src": "h6",
+     "dst": "h10",
+     "bw_mbps": 173.53557668498968
+    },
+    {
+     "interval": 0.0,
+     "src": "h8",
+     "dst": "h10",
+     "bw_mbps": 90.4147503592995
+    },
+    {
+     "interval": 0.0,
+     "src": "h2",
+     "dst": "h10",
+     "bw_mbps": 139.2124273465841
+    },
+    {
+     "interval": 0.0,
+     "src": "h1",
+     "dst": "h8",
+     "bw_mbps": 188.02349293099283
+    },
+    {
+     "interval": 0.0,
+     "src": "h5",
+     "dst": "h9",
+     "bw_mbps": 108.14128784179258
+    },
+    {
+     "interval": 0.0,
+     "src": "h4",
+     "dst": "h11",
+     "bw_mbps": 168.2163282347083
+    },
+    {
+     "interval": 0.0,
+     "src": "h8",
+     "dst": "h9",
+     "bw_mbps": 114.04023289117598
+    },
+    {
+     "interval": 0.0,
+     "src": "h9",
+     "dst": "h8",
+     "bw_mbps": 159.21889595788952
+    },
+    {
+     "interval": 0.0,
+     "src": "h7",
+     "dst": "h3",
+     "bw_mbps": 136.53644969085718
+    },
+    {
+     "interval": 0.0,
+     "src": "h4",
+     "dst": "h3",
+     "bw_mbps": 194.61406275881833
+    },
+    {
+     "interval": 0.0,
+     "src": "h9",
+     "dst": "h7",
+     "bw_mbps": 70.12236663572489
+    },
+    {
+     "interval": 0.0,
+     "src": "h1",
+     "dst": "h2",
+     "bw_mbps": 104.82794876857211
+    },
+    {
+     "interval": 0.0,
+     "src": "h3",
+     "dst": "h10",
+     "bw_mbps": 55.3829947143445
+    }
+   ]
+  },
+  {
+   "batch_id": 35,
+   "nf": 15,
+   "run": 4,
+   "flows": [
+    {
+     "interval": 0.0,
+     "src": "h4",
+     "dst": "h5",
+     "bw_mbps": 63.00773789523828
+    },
+    {
+     "interval": 0.0,
+     "src": "h2",
+     "dst": "h7",
+     "bw_mbps": 140.87778255798196
+    },
+    {
+     "interval": 0.0,
+     "src": "h8",
+     "dst": "h3",
+     "bw_mbps": 150.75521847747098
+    },
+    {
+     "interval": 0.0,
+     "src": "h2",
+     "dst": "h11",
+     "bw_mbps": 125.8930663565623
+    },
+    {
+     "interval": 0.0,
+     "src": "h1",
+     "dst": "h7",
+     "bw_mbps": 76.66852613611766
+    },
+    {
+     "interval": 0.0,
+     "src": "h9",
+     "dst": "h5",
+     "bw_mbps": 121.03818313777177
+    },
+    {
+     "interval": 0.0,
+     "src": "h1",
+     "dst": "h4",
+     "bw_mbps": 63.40193108980855
+    },
+    {
+     "interval": 0.0,
+     "src": "h9",
+     "dst": "h11",
+     "bw_mbps": 190.1882545849862
+    },
+    {
+     "interval": 0.0,
+     "src": "h6",
+     "dst": "h5",
+     "bw_mbps": 179.82262552776248
+    },
+    {
+     "interval": 0.0,
+     "src": "h3",
+     "dst": "h2",
+     "bw_mbps": 132.14583043805808
+    },
+    {
+     "interval": 0.0,
+     "src": "h5",
+     "dst": "h4",
+     "bw_mbps": 95.0368609359987
+    },
+    {
+     "interval": 0.0,
+     "src": "h1",
+     "dst": "h5",
+     "bw_mbps": 186.33054341220296
+    },
+    {
+     "interval": 0.0,
+     "src": "h5",
+     "dst": "h4",
+     "bw_mbps": 135.85502025288372
+    },
+    {
+     "interval": 0.0,
+     "src": "h3",
+     "dst": "h5",
+     "bw_mbps": 182.3475859818185
+    },
+    {
+     "interval": 0.0,
+     "src": "h5",
+     "dst": "h6",
+     "bw_mbps": 177.2066132335452
+    }
+   ]
+  },
+  {
+   "batch_id": 36,
+   "nf": 15,
+   "run": 5,
+   "flows": [
+    {
+     "interval": 0.0,
+     "src": "h10",
+     "dst": "h5",
+     "bw_mbps": 69.00488488254045
+    },
+    {
+     "interval": 0.0,
+     "src": "h6",
+     "dst": "h9",
+     "bw_mbps": 50.2662293303802
+    },
+    {
+     "interval": 0.0,
+     "src": "h1",
+     "dst": "h8",
+     "bw_mbps": 180.71071170864232
+    },
+    {
+     "interval": 0.0,
+     "src": "h4",
+     "dst": "h1",
+     "bw_mbps": 81.41845737426769
+    },
+    {
+     "interval": 0.0,
+     "src": "h3",
+     "dst": "h2",
+     "bw_mbps": 82.32217538370983
+    },
+    {
+     "interval": 0.0,
+     "src": "h6",
+     "dst": "h8",
+     "bw_mbps": 197.36316632388878
+    },
+    {
+     "interval": 0.0,
+     "src": "h4",
+     "dst": "h7",
+     "bw_mbps": 180.86116481552028
+    },
+    {
+     "interval": 0.0,
+     "src": "h9",
+     "dst": "h2",
+     "bw_mbps": 93.39577516203897
+    },
+    {
+     "interval": 0.0,
+     "src": "h10",
+     "dst": "h4",
+     "bw_mbps": 194.22169834251252
+    },
+    {
+     "interval": 0.0,
+     "src": "h1",
+     "dst": "h4",
+     "bw_mbps": 130.8835203306216
+    },
+    {
+     "interval": 0.0,
+     "src": "h7",
+     "dst": "h5",
+     "bw_mbps": 151.67457158758884
+    },
+    {
+     "interval": 0.0,
+     "src": "h3",
+     "dst": "h7",
+     "bw_mbps": 80.71692718006892
+    },
+    {
+     "interval": 0.0,
+     "src": "h3",
+     "dst": "h2",
+     "bw_mbps": 191.14640016319987
+    },
+    {
+     "interval": 0.0,
+     "src": "h3",
+     "dst": "h10",
+     "bw_mbps": 153.59629116603622
+    },
+    {
+     "interval": 0.0,
+     "src": "h10",
+     "dst": "h8",
+     "bw_mbps": 194.9846468475793
+    }
+   ]
+  },
+  {
+   "batch_id": 37,
+   "nf": 15,
+   "run": 6,
+   "flows": [
+    {
+     "interval": 0.0,
+     "src": "h10",
+     "dst": "h2",
+     "bw_mbps": 198.5354458091422
+    },
+    {
+     "interval": 0.0,
+     "src": "h8",
+     "dst": "h5",
+     "bw_mbps": 104.32108804615146
+    },
+    {
+     "interval": 0.0,
+     "src": "h1",
+     "dst": "h11",
+     "bw_mbps": 111.49173021850905
+    },
+    {
+     "interval": 0.0,
+     "src": "h3",
+     "dst": "h10",
+     "bw_mbps": 87.5730001686652
+    },
+    {
+     "interval": 0.0,
+     "src": "h8",
+     "dst": "h6",
+     "bw_mbps": 154.9431433086623
+    },
+    {
+     "interval": 0.0,
+     "src": "h6",
+     "dst": "h1",
+     "bw_mbps": 163.33532727937626
+    },
+    {
+     "interval": 0.0,
+     "src": "h5",
+     "dst": "h8",
+     "bw_mbps": 155.11207949547338
+    },
+    {
+     "interval": 0.0,
+     "src": "h4",
+     "dst": "h7",
+     "bw_mbps": 169.4616291200931
+    },
+    {
+     "interval": 0.0,
+     "src": "h9",
+     "dst": "h11",
+     "bw_mbps": 64.63263923455737
+    },
+    {
+     "interval": 0.0,
+     "src": "h11",
+     "dst": "h2",
+     "bw_mbps": 56.85246466312907
+    },
+    {
+     "interval": 0.0,
+     "src": "h4",
+     "dst": "h10",
+     "bw_mbps": 185.41456781425435
+    },
+    {
+     "interval": 0.0,
+     "src": "h9",
+     "dst": "h5",
+     "bw_mbps": 174.1856288038984
+    },
+    {
+     "interval": 0.0,
+     "src": "h11",
+     "dst": "h10",
+     "bw_mbps": 186.90137568158607
+    },
+    {
+     "interval": 0.0,
+     "src": "h11",
+     "dst": "h2",
+     "bw_mbps": 123.0053103708519
+    },
+    {
+     "interval": 0.0,
+     "src": "h7",
+     "dst": "h6",
+     "bw_mbps": 174.90846541841836
+    }
+   ]
+  },
+  {
+   "batch_id": 38,
+   "nf": 15,
+   "run": 7,
+   "flows": [
+    {
+     "interval": 0.0,
+     "src": "h6",
+     "dst": "h3",
+     "bw_mbps": 57.43839700846572
+    },
+    {
+     "interval": 0.0,
+     "src": "h7",
+     "dst": "h1",
+     "bw_mbps": 83.16227351864725
+    },
+    {
+     "interval": 0.0,
+     "src": "h2",
+     "dst": "h9",
+     "bw_mbps": 133.4997346905639
+    },
+    {
+     "interval": 0.0,
+     "src": "h2",
+     "dst": "h6",
+     "bw_mbps": 69.97622246624077
+    },
+    {
+     "interval": 0.0,
+     "src": "h10",
+     "dst": "h1",
+     "bw_mbps": 112.87085653571978
+    },
+    {
+     "interval": 0.0,
+     "src": "h9",
+     "dst": "h4",
+     "bw_mbps": 131.10288282982137
+    },
+    {
+     "interval": 0.0,
+     "src": "h1",
+     "dst": "h2",
+     "bw_mbps": 135.63705344701015
+    },
+    {
+     "interval": 0.0,
+     "src": "h7",
+     "dst": "h11",
+     "bw_mbps": 134.0385915519219
+    },
+    {
+     "interval": 0.0,
+     "src": "h2",
+     "dst": "h4",
+     "bw_mbps": 152.30040421418067
+    },
+    {
+     "interval": 0.0,
+     "src": "h2",
+     "dst": "h9",
+     "bw_mbps": 65.45835686653871
+    },
+    {
+     "interval": 0.0,
+     "src": "h7",
+     "dst": "h1",
+     "bw_mbps": 135.68065871176884
+    },
+    {
+     "interval": 0.0,
+     "src": "h10",
+     "dst": "h2",
+     "bw_mbps": 78.18065401807152
+    },
+    {
+     "interval": 0.0,
+     "src": "h4",
+     "dst": "h10",
+     "bw_mbps": 64.61458639921
+    },
+    {
+     "interval": 0.0,
+     "src": "h1",
+     "dst": "h10",
+     "bw_mbps": 156.81661486192303
+    },
+    {
+     "interval": 0.0,
+     "src": "h10",
+     "dst": "h7",
+     "bw_mbps": 134.655243970008
+    }
+   ]
+  },
+  {
+   "batch_id": 39,
+   "nf": 15,
+   "run": 8,
+   "flows": [
+    {
+     "interval": 0.0,
+     "src": "h4",
+     "dst": "h6",
+     "bw_mbps": 185.30964506174425
+    },
+    {
+     "interval": 0.0,
+     "src": "h7",
+     "dst": "h3",
+     "bw_mbps": 106.86131312623836
+    },
+    {
+     "interval": 0.0,
+     "src": "h4",
+     "dst": "h1",
+     "bw_mbps": 67.05963909212
+    },
+    {
+     "interval": 0.0,
+     "src": "h2",
+     "dst": "h3",
+     "bw_mbps": 88.75350590478692
+    },
+    {
+     "interval": 0.0,
+     "src": "h4",
+     "dst": "h9",
+     "bw_mbps": 198.74035956066018
+    },
+    {
+     "interval": 0.0,
+     "src": "h4",
+     "dst": "h7",
+     "bw_mbps": 59.46330210533278
+    },
+    {
+     "interval": 0.0,
+     "src": "h11",
+     "dst": "h1",
+     "bw_mbps": 143.02519429050264
+    },
+    {
+     "interval": 0.0,
+     "src": "h8",
+     "dst": "h11",
+     "bw_mbps": 106.58077013611299
+    },
+    {
+     "interval": 0.0,
+     "src": "h8",
+     "dst": "h7",
+     "bw_mbps": 149.12647574177487
+    },
+    {
+     "interval": 0.0,
+     "src": "h8",
+     "dst": "h10",
+     "bw_mbps": 100.76578807207105
+    },
+    {
+     "interval": 0.0,
+     "src": "h4",
+     "dst": "h7",
+     "bw_mbps": 153.69508574089582
+    },
+    {
+     "interval": 0.0,
+     "src": "h2",
+     "dst": "h8",
+     "bw_mbps": 124.63708024851081
+    },
+    {
+     "interval": 0.0,
+     "src": "h4",
+     "dst": "h1",
+     "bw_mbps": 147.45820483208945
+    },
+    {
+     "interval": 0.0,
+     "src": "h5",
+     "dst": "h9",
+     "bw_mbps": 185.20624400069897
+    },
+    {
+     "interval": 0.0,
+     "src": "h7",
+     "dst": "h8",
+     "bw_mbps": 137.23048173829096
+    }
+   ]
+  },
+  {
+   "batch_id": 40,
+   "nf": 15,
+   "run": 9,
+   "flows": [
+    {
+     "interval": 0.0,
+     "src": "h8",
+     "dst": "h10",
+     "bw_mbps": 166.13142008532668
+    },
+    {
+     "interval": 0.0,
+     "src": "h6",
+     "dst": "h5",
+     "bw_mbps": 107.54972672789722
+    },
+    {
+     "interval": 0.0,
+     "src": "h3",
+     "dst": "h11",
+     "bw_mbps": 161.91428253866428
+    },
+    {
+     "interval": 0.0,
+     "src": "h11",
+     "dst": "h1",
+     "bw_mbps": 65.25041563692176
+    },
+    {
+     "interval": 0.0,
+     "src": "h6",
+     "dst": "h9",
+     "bw_mbps": 93.67671184796107
+    },
+    {
+     "interval": 0.0,
+     "src": "h8",
+     "dst": "h10",
+     "bw_mbps": 151.13540018830568
+    },
+    {
+     "interval": 0.0,
+     "src": "h2",
+     "dst": "h6",
+     "bw_mbps": 158.85595283619574
+    },
+    {
+     "interval": 0.0,
+     "src": "h9",
+     "dst": "h10",
+     "bw_mbps": 113.26330925104325
+    },
+    {
+     "interval": 0.0,
+     "src": "h1",
+     "dst": "h7",
+     "bw_mbps": 63.156857459895576
+    },
+    {
+     "interval": 0.0,
+     "src": "h3",
+     "dst": "h8",
+     "bw_mbps": 90.01003568401107
+    },
+    {
+     "interval": 0.0,
+     "src": "h7",
+     "dst": "h3",
+     "bw_mbps": 81.48351952047226
+    },
+    {
+     "interval": 0.0,
+     "src": "h3",
+     "dst": "h4",
+     "bw_mbps": 92.17766226268532
+    },
+    {
+     "interval": 0.0,
+     "src": "h1",
+     "dst": "h2",
+     "bw_mbps": 171.42660510897045
+    },
+    {
+     "interval": 0.0,
+     "src": "h3",
+     "dst": "h9",
+     "bw_mbps": 79.9224831634768
+    },
+    {
+     "interval": 0.0,
+     "src": "h10",
+     "dst": "h2",
+     "bw_mbps": 182.95995966189162
+    }
+   ]
+  },
+  {
+   "batch_id": 41,
+   "nf": 20,
+   "run": 0,
+   "flows": [
+    {
+     "interval": 0.0,
+     "src": "h7",
+     "dst": "h11",
+     "bw_mbps": 170.75417405195336
+    },
+    {
+     "interval": 0.0,
+     "src": "h1",
+     "dst": "h5",
+     "bw_mbps": 132.30489557533838
+    },
+    {
+     "interval": 0.0,
+     "src": "h9",
+     "dst": "h8",
+     "bw_mbps": 52.106255024602845
+    },
+    {
+     "interval": 0.0,
+     "src": "h7",
+     "dst": "h5",
+     "bw_mbps": 157.9557029605931
+    },
+    {
+     "interval": 0.0,
+     "src": "h8",
+     "dst": "h6",
+     "bw_mbps": 109.82353133364032
+    },
+    {
+     "interval": 0.0,
+     "src": "h10",
+     "dst": "h4",
+     "bw_mbps": 173.72674657223496
+    },
+    {
+     "interval": 0.0,
+     "src": "h9",
+     "dst": "h3",
+     "bw_mbps": 150.2229801847776
+    },
+    {
+     "interval": 0.0,
+     "src": "h5",
+     "dst": "h3",
+     "bw_mbps": 50.17142289716424
+    },
+    {
+     "interval": 0.0,
+     "src": "h2",
+     "dst": "h10",
+     "bw_mbps": 124.0366799697987
+    },
+    {
+     "interval": 0.0,
+     "src": "h5",
+     "dst": "h9",
+     "bw_mbps": 180.14041632391712
+    },
+    {
+     "interval": 0.0,
+     "src": "h10",
+     "dst": "h3",
+     "bw_mbps": 86.5866315330698
+    },
+    {
+     "interval": 0.0,
+     "src": "h5",
+     "dst": "h2",
+     "bw_mbps": 98.7806544121085
+    },
+    {
+     "interval": 0.0,
+     "src": "h2",
+     "dst": "h6",
+     "bw_mbps": 180.57068481629818
+    },
+    {
+     "interval": 0.0,
+     "src": "h8",
+     "dst": "h9",
+     "bw_mbps": 78.66006372535858
+    },
+    {
+     "interval": 0.0,
+     "src": "h2",
+     "dst": "h6",
+     "bw_mbps": 135.1266110931008
+    },
+    {
+     "interval": 0.0,
+     "src": "h7",
+     "dst": "h6",
+     "bw_mbps": 85.79238929228302
+    },
+    {
+     "interval": 0.0,
+     "src": "h10",
+     "dst": "h4",
+     "bw_mbps": 195.1310375435215
+    },
+    {
+     "interval": 0.0,
+     "src": "h9",
+     "dst": "h8",
+     "bw_mbps": 170.4769203919805
+    },
+    {
+     "interval": 0.0,
+     "src": "h8",
+     "dst": "h9",
+     "bw_mbps": 117.19543571533555
+    },
+    {
+     "interval": 0.0,
+     "src": "h5",
+     "dst": "h1",
+     "bw_mbps": 62.06687278288031
+    }
+   ]
+  },
+  {
+   "batch_id": 42,
+   "nf": 20,
+   "run": 1,
+   "flows": [
+    {
+     "interval": 0.0,
+     "src": "h3",
+     "dst": "h10",
+     "bw_mbps": 101.85506220631287
+    },
+    {
+     "interval": 0.0,
+     "src": "h2",
+     "dst": "h5",
+     "bw_mbps": 151.52728097749616
+    },
+    {
+     "interval": 0.0,
+     "src": "h2",
+     "dst": "h8",
+     "bw_mbps": 164.1421606312731
+    },
+    {
+     "interval": 0.0,
+     "src": "h8",
+     "dst": "h11",
+     "bw_mbps": 192.83666829367905
+    },
+    {
+     "interval": 0.0,
+     "src": "h11",
+     "dst": "h7",
+     "bw_mbps": 188.9759935678799
+    },
+    {
+     "interval": 0.0,
+     "src": "h4",
+     "dst": "h2",
+     "bw_mbps": 112.42699083415192
+    },
+    {
+     "interval": 0.0,
+     "src": "h8",
+     "dst": "h1",
+     "bw_mbps": 187.44047532579413
+    },
+    {
+     "interval": 0.0,
+     "src": "h7",
+     "dst": "h11",
+     "bw_mbps": 188.32828437048312
+    },
+    {
+     "interval": 0.0,
+     "src": "h10",
+     "dst": "h1",
+     "bw_mbps": 65.00004066441907
+    },
+    {
+     "interval": 0.0,
+     "src": "h8",
+     "dst": "h5",
+     "bw_mbps": 144.40293572009733
+    },
+    {
+     "interval": 0.0,
+     "src": "h4",
+     "dst": "h10",
+     "bw_mbps": 158.54585155093653
+    },
+    {
+     "interval": 0.0,
+     "src": "h2",
+     "dst": "h6",
+     "bw_mbps": 94.45855891804018
+    },
+    {
+     "interval": 0.0,
+     "src": "h1",
+     "dst": "h11",
+     "bw_mbps": 161.47199906337465
+    },
+    {
+     "interval": 0.0,
+     "src": "h1",
+     "dst": "h9",
+     "bw_mbps": 184.33630919622377
+    },
+    {
+     "interval": 0.0,
+     "src": "h1",
+     "dst": "h7",
+     "bw_mbps": 195.98783855645928
+    },
+    {
+     "interval": 0.0,
+     "src": "h11",
+     "dst": "h4",
+     "bw_mbps": 125.11995502163533
+    },
+    {
+     "interval": 0.0,
+     "src": "h7",
+     "dst": "h1",
+     "bw_mbps": 195.08154104140436
+    },
+    {
+     "interval": 0.0,
+     "src": "h9",
+     "dst": "h4",
+     "bw_mbps": 126.15758757669741
+    },
+    {
+     "interval": 0.0,
+     "src": "h8",
+     "dst": "h11",
+     "bw_mbps": 186.527758840813
+    },
+    {
+     "interval": 0.0,
+     "src": "h9",
+     "dst": "h4",
+     "bw_mbps": 78.47745936740395
+    }
+   ]
+  },
+  {
+   "batch_id": 43,
+   "nf": 20,
+   "run": 2,
+   "flows": [
+    {
+     "interval": 0.0,
+     "src": "h1",
+     "dst": "h2",
+     "bw_mbps": 126.52500403324943
+    },
+    {
+     "interval": 0.0,
+     "src": "h2",
+     "dst": "h6",
+     "bw_mbps": 103.95371056946018
+    },
+    {
+     "interval": 0.0,
+     "src": "h3",
+     "dst": "h5",
+     "bw_mbps": 127.0606100646552
+    },
+    {
+     "interval": 0.0,
+     "src": "h5",
+     "dst": "h10",
+     "bw_mbps": 133.98354744372162
+    },
+    {
+     "interval": 0.0,
+     "src": "h4",
+     "dst": "h10",
+     "bw_mbps": 199.27665057804978
+    },
+    {
+     "interval": 0.0,
+     "src": "h1",
+     "dst": "h10",
+     "bw_mbps": 116.84564180310062
+    },
+    {
+     "interval": 0.0,
+     "src": "h11",
+     "dst": "h3",
+     "bw_mbps": 112.20064915836046
+    },
+    {
+     "interval": 0.0,
+     "src": "h7",
+     "dst": "h11",
+     "bw_mbps": 128.80485755196992
+    },
+    {
+     "interval": 0.0,
+     "src": "h9",
+     "dst": "h6",
+     "bw_mbps": 186.2717119189562
+    },
+    {
+     "interval": 0.0,
+     "src": "h9",
+     "dst": "h8",
+     "bw_mbps": 104.63832854078817
+    },
+    {
+     "interval": 0.0,
+     "src": "h9",
+     "dst": "h5",
+     "bw_mbps": 139.02283387681877
+    },
+    {
+     "interval": 0.0,
+     "src": "h1",
+     "dst": "h11",
+     "bw_mbps": 104.2829572941846
+    },
+    {
+     "interval": 0.0,
+     "src": "h6",
+     "dst": "h8",
+     "bw_mbps": 178.8450229487206
+    },
+    {
+     "interval": 0.0,
+     "src": "h6",
+     "dst": "h7",
+     "bw_mbps": 116.86534415317846
+    },
+    {
+     "interval": 0.0,
+     "src": "h7",
+     "dst": "h9",
+     "bw_mbps": 193.2399679951415
+    },
+    {
+     "interval": 0.0,
+     "src": "h3",
+     "dst": "h9",
+     "bw_mbps": 109.97952414507145
+    },
+    {
+     "interval": 0.0,
+     "src": "h3",
+     "dst": "h4",
+     "bw_mbps": 160.78853323467825
+    },
+    {
+     "interval": 0.0,
+     "src": "h4",
+     "dst": "h1",
+     "bw_mbps": 148.23664672339973
+    },
+    {
+     "interval": 0.0,
+     "src": "h3",
+     "dst": "h6",
+     "bw_mbps": 87.48526516185765
+    },
+    {
+     "interval": 0.0,
+     "src": "h3",
+     "dst": "h11",
+     "bw_mbps": 91.86533643845326
+    }
+   ]
+  },
+  {
+   "batch_id": 44,
+   "nf": 20,
+   "run": 3,
+   "flows": [
+    {
+     "interval": 0.0,
+     "src": "h4",
+     "dst": "h10",
+     "bw_mbps": 116.69315840761409
+    },
+    {
+     "interval": 0.0,
+     "src": "h9",
+     "dst": "h3",
+     "bw_mbps": 190.33800825567815
+    },
+    {
+     "interval": 0.0,
+     "src": "h6",
+     "dst": "h10",
+     "bw_mbps": 181.82999905070625
+    },
+    {
+     "interval": 0.0,
+     "src": "h8",
+     "dst": "h10",
+     "bw_mbps": 64.61814645963159
+    },
+    {
+     "interval": 0.0,
+     "src": "h2",
+     "dst": "h10",
+     "bw_mbps": 70.39532903010033
+    },
+    {
+     "interval": 0.0,
+     "src": "h1",
+     "dst": "h8",
+     "bw_mbps": 82.5480411849706
+    },
+    {
+     "interval": 0.0,
+     "src": "h5",
+     "dst": "h9",
+     "bw_mbps": 194.82202083473044
+    },
+    {
+     "interval": 0.0,
+     "src": "h4",
+     "dst": "h11",
+     "bw_mbps": 115.42427999411439
+    },
+    {
+     "interval": 0.0,
+     "src": "h8",
+     "dst": "h9",
+     "bw_mbps": 143.9972436300206
+    },
+    {
+     "interval": 0.0,
+     "src": "h9",
+     "dst": "h8",
+     "bw_mbps": 95.1539297638258
+    },
+    {
+     "interval": 0.0,
+     "src": "h7",
+     "dst": "h3",
+     "bw_mbps": 126.08644757435893
+    },
+    {
+     "interval": 0.0,
+     "src": "h4",
+     "dst": "h3",
+     "bw_mbps": 107.87993882673538
+    },
+    {
+     "interval": 0.0,
+     "src": "h9",
+     "dst": "h7",
+     "bw_mbps": 102.63657331552702
+    },
+    {
+     "interval": 0.0,
+     "src": "h1",
+     "dst": "h2",
+     "bw_mbps": 137.76111611080452
+    },
+    {
+     "interval": 0.0,
+     "src": "h3",
+     "dst": "h10",
+     "bw_mbps": 137.63776894552984
+    },
+    {
+     "interval": 0.0,
+     "src": "h1",
+     "dst": "h5",
+     "bw_mbps": 185.63026562716627
+    },
+    {
+     "interval": 0.0,
+     "src": "h1",
+     "dst": "h5",
+     "bw_mbps": 152.297320495245
+    },
+    {
+     "interval": 0.0,
+     "src": "h8",
+     "dst": "h10",
+     "bw_mbps": 189.34184018000255
+    },
+    {
+     "interval": 0.0,
+     "src": "h7",
+     "dst": "h11",
+     "bw_mbps": 178.46008495951335
+    },
+    {
+     "interval": 0.0,
+     "src": "h7",
+     "dst": "h10",
+     "bw_mbps": 198.64844673032226
+    }
+   ]
+  },
+  {
+   "batch_id": 45,
+   "nf": 20,
+   "run": 4,
+   "flows": [
+    {
+     "interval": 0.0,
+     "src": "h4",
+     "dst": "h5",
+     "bw_mbps": 63.40193108980855
+    },
+    {
+     "interval": 0.0,
+     "src": "h2",
+     "dst": "h7",
+     "bw_mbps": 190.1882545849862
+    },
+    {
+     "interval": 0.0,
+     "src": "h8",
+     "dst": "h3",
+     "bw_mbps": 179.82262552776248
+    },
+    {
+     "interval": 0.0,
+     "src": "h2",
+     "dst": "h11",
+     "bw_mbps": 132.14583043805808
+    },
+    {
+     "interval": 0.0,
+     "src": "h1",
+     "dst": "h7",
+     "bw_mbps": 95.0368609359987
+    },
+    {
+     "interval": 0.0,
+     "src": "h9",
+     "dst": "h5",
+     "bw_mbps": 186.33054341220296
+    },
+    {
+     "interval": 0.0,
+     "src": "h1",
+     "dst": "h4",
+     "bw_mbps": 135.85502025288372
+    },
+    {
+     "interval": 0.0,
+     "src": "h9",
+     "dst": "h11",
+     "bw_mbps": 182.3475859818185
+    },
+    {
+     "interval": 0.0,
+     "src": "h6",
+     "dst": "h5",
+     "bw_mbps": 177.2066132335452
+    },
+    {
+     "interval": 0.0,
+     "src": "h3",
+     "dst": "h2",
+     "bw_mbps": 126.25585629991274
+    },
+    {
+     "interval": 0.0,
+     "src": "h5",
+     "dst": "h4",
+     "bw_mbps": 112.0919064697598
+    },
+    {
+     "interval": 0.0,
+     "src": "h1",
+     "dst": "h5",
+     "bw_mbps": 139.83687082849843
+    },
+    {
+     "interval": 0.0,
+     "src": "h5",
+     "dst": "h4",
+     "bw_mbps": 114.65645259399606
+    },
+    {
+     "interval": 0.0,
+     "src": "h3",
+     "dst": "h5",
+     "bw_mbps": 74.19809091824126
+    },
+    {
+     "interval": 0.0,
+     "src": "h5",
+     "dst": "h6",
+     "bw_mbps": 95.76673946491084
+    },
+    {
+     "interval": 0.0,
+     "src": "h2",
+     "dst": "h10",
+     "bw_mbps": 171.8888477951931
+    },
+    {
+     "interval": 0.0,
+     "src": "h6",
+     "dst": "h7",
+     "bw_mbps": 56.48577036083727
+    },
+    {
+     "interval": 0.0,
+     "src": "h9",
+     "dst": "h4",
+     "bw_mbps": 56.948299850526894
+    },
+    {
+     "interval": 0.0,
+     "src": "h3",
+     "dst": "h4",
+     "bw_mbps": 143.95261183098552
+    },
+    {
+     "interval": 0.0,
+     "src": "h8",
+     "dst": "h5",
+     "bw_mbps": 92.0649817424328
+    }
+   ]
+  },
+  {
+   "batch_id": 46,
+   "nf": 20,
+   "run": 5,
+   "flows": [
+    {
+     "interval": 0.0,
+     "src": "h10",
+     "dst": "h5",
+     "bw_mbps": 194.22169834251252
+    },
+    {
+     "interval": 0.0,
+     "src": "h6",
+     "dst": "h9",
+     "bw_mbps": 130.8835203306216
+    },
+    {
+     "interval": 0.0,
+     "src": "h1",
+     "dst": "h8",
+     "bw_mbps": 151.67457158758884
+    },
+    {
+     "interval": 0.0,
+     "src": "h4",
+     "dst": "h1",
+     "bw_mbps": 80.71692718006892
+    },
+    {
+     "interval": 0.0,
+     "src": "h3",
+     "dst": "h2",
+     "bw_mbps": 191.14640016319987
+    },
+    {
+     "interval": 0.0,
+     "src": "h6",
+     "dst": "h8",
+     "bw_mbps": 153.59629116603622
+    },
+    {
+     "interval": 0.0,
+     "src": "h4",
+     "dst": "h7",
+     "bw_mbps": 194.9846468475793
+    },
+    {
+     "interval": 0.0,
+     "src": "h9",
+     "dst": "h2",
+     "bw_mbps": 184.06125163647178
+    },
+    {
+     "interval": 0.0,
+     "src": "h10",
+     "dst": "h4",
+     "bw_mbps": 94.81833467808016
+    },
+    {
+     "interval": 0.0,
+     "src": "h1",
+     "dst": "h4",
+     "bw_mbps": 104.17849020835763
+    },
+    {
+     "interval": 0.0,
+     "src": "h7",
+     "dst": "h5",
+     "bw_mbps": 74.89340856946184
+    },
+    {
+     "interval": 0.0,
+     "src": "h3",
+     "dst": "h7",
+     "bw_mbps": 71.85528643110237
+    },
+    {
+     "interval": 0.0,
+     "src": "h3",
+     "dst": "h2",
+     "bw_mbps": 59.77095700635144
+    },
+    {
+     "interval": 0.0,
+     "src": "h3",
+     "dst": "h10",
+     "bw_mbps": 95.20386511541938
+    },
+    {
+     "interval": 0.0,
+     "src": "h10",
+     "dst": "h8",
+     "bw_mbps": 140.46649961114815
+    },
+    {
+     "interval": 0.0,
+     "src": "h3",
+     "dst": "h11",
+     "bw_mbps": 50.507467906153515
+    },
+    {
+     "interval": 0.0,
+     "src": "h1",
+     "dst": "h11",
+     "bw_mbps": 151.69013743215368
+    },
+    {
+     "interval": 0.0,
+     "src": "h4",
+     "dst": "h11",
+     "bw_mbps": 100.68452924417977
+    },
+    {
+     "interval": 0.0,
+     "src": "h3",
+     "dst": "h11",
+     "bw_mbps": 96.49368974046932
+    },
+    {
+     "interval": 0.0,
+     "src": "h5",
+     "dst": "h6",
+     "bw_mbps": 172.77771119706063
+    }
+   ]
+  },
+  {
+   "batch_id": 47,
+   "nf": 20,
+   "run": 6,
+   "flows": [
+    {
+     "interval": 0.0,
+     "src": "h10",
+     "dst": "h2",
+     "bw_mbps": 138.28546952765112
+    },
+    {
+     "interval": 0.0,
+     "src": "h8",
+     "dst": "h5",
+     "bw_mbps": 80.13114798207303
+    },
+    {
+     "interval": 0.0,
+     "src": "h1",
+     "dst": "h11",
+     "bw_mbps": 148.31059900597762
+    },
+    {
+     "interval": 0.0,
+     "src": "h3",
+     "dst": "h10",
+     "bw_mbps": 104.05693481121442
+    },
+    {
+     "interval": 0.0,
+     "src": "h8",
+     "dst": "h6",
+     "bw_mbps": 189.91058226606594
+    },
+    {
+     "interval": 0.0,
+     "src": "h6",
+     "dst": "h1",
+     "bw_mbps": 186.42668037905136
+    },
+    {
+     "interval": 0.0,
+     "src": "h5",
+     "dst": "h8",
+     "bw_mbps": 127.19767418788686
+    },
+    {
+     "interval": 0.0,
+     "src": "h4",
+     "dst": "h7",
+     "bw_mbps": 146.68577161062422
+    },
+    {
+     "interval": 0.0,
+     "src": "h9",
+     "dst": "h11",
+     "bw_mbps": 154.68655291096312
+    },
+    {
+     "interval": 0.0,
+     "src": "h11",
+     "dst": "h2",
+     "bw_mbps": 170.82573827768556
+    },
+    {
+     "interval": 0.0,
+     "src": "h4",
+     "dst": "h10",
+     "bw_mbps": 196.45625082734264
+    },
+    {
+     "interval": 0.0,
+     "src": "h9",
+     "dst": "h5",
+     "bw_mbps": 54.263297058804085
+    },
+    {
+     "interval": 0.0,
+     "src": "h11",
+     "dst": "h10",
+     "bw_mbps": 104.20646322320665
+    },
+    {
+     "interval": 0.0,
+     "src": "h11",
+     "dst": "h2",
+     "bw_mbps": 140.26208605209956
+    },
+    {
+     "interval": 0.0,
+     "src": "h7",
+     "dst": "h6",
+     "bw_mbps": 95.64866091018126
+    },
+    {
+     "interval": 0.0,
+     "src": "h2",
+     "dst": "h6",
+     "bw_mbps": 138.373511045707
+    },
+    {
+     "interval": 0.0,
+     "src": "h7",
+     "dst": "h5",
+     "bw_mbps": 63.45311943459192
+    },
+    {
+     "interval": 0.0,
+     "src": "h8",
+     "dst": "h2",
+     "bw_mbps": 182.0118263497387
+    },
+    {
+     "interval": 0.0,
+     "src": "h4",
+     "dst": "h5",
+     "bw_mbps": 128.78947764537347
+    },
+    {
+     "interval": 0.0,
+     "src": "h2",
+     "dst": "h1",
+     "bw_mbps": 67.52365895533009
+    }
+   ]
+  },
+  {
+   "batch_id": 48,
+   "nf": 20,
+   "run": 7,
+   "flows": [
+    {
+     "interval": 0.0,
+     "src": "h6",
+     "dst": "h3",
+     "bw_mbps": 135.63705344701015
+    },
+    {
+     "interval": 0.0,
+     "src": "h7",
+     "dst": "h1",
+     "bw_mbps": 134.0385915519219
+    },
+    {
+     "interval": 0.0,
+     "src": "h2",
+     "dst": "h9",
+     "bw_mbps": 152.30040421418067
+    },
+    {
+     "interval": 0.0,
+     "src": "h2",
+     "dst": "h6",
+     "bw_mbps": 65.45835686653871
+    },
+    {
+     "interval": 0.0,
+     "src": "h10",
+     "dst": "h1",
+     "bw_mbps": 135.68065871176884
+    },
+    {
+     "interval": 0.0,
+     "src": "h9",
+     "dst": "h4",
+     "bw_mbps": 78.18065401807152
+    },
+    {
+     "interval": 0.0,
+     "src": "h1",
+     "dst": "h2",
+     "bw_mbps": 64.61458639921
+    },
+    {
+     "interval": 0.0,
+     "src": "h7",
+     "dst": "h11",
+     "bw_mbps": 156.81661486192303
+    },
+    {
+     "interval": 0.0,
+     "src": "h2",
+     "dst": "h4",
+     "bw_mbps": 134.655243970008
+    },
+    {
+     "interval": 0.0,
+     "src": "h2",
+     "dst": "h9",
+     "bw_mbps": 142.85143897603308
+    },
+    {
+     "interval": 0.0,
+     "src": "h7",
+     "dst": "h1",
+     "bw_mbps": 124.46217426702377
+    },
+    {
+     "interval": 0.0,
+     "src": "h10",
+     "dst": "h2",
+     "bw_mbps": 129.75803698702785
+    },
+    {
+     "interval": 0.0,
+     "src": "h4",
+     "dst": "h10",
+     "bw_mbps": 166.58431624712105
+    },
+    {
+     "interval": 0.0,
+     "src": "h1",
+     "dst": "h10",
+     "bw_mbps": 119.8402798759511
+    },
+    {
+     "interval": 0.0,
+     "src": "h10",
+     "dst": "h7",
+     "bw_mbps": 188.51620754582922
+    },
+    {
+     "interval": 0.0,
+     "src": "h1",
+     "dst": "h4",
+     "bw_mbps": 104.23735339168495
+    },
+    {
+     "interval": 0.0,
+     "src": "h1",
+     "dst": "h9",
+     "bw_mbps": 87.2639877286324
+    },
+    {
+     "interval": 0.0,
+     "src": "h3",
+     "dst": "h5",
+     "bw_mbps": 76.96501243747147
+    },
+    {
+     "interval": 0.0,
+     "src": "h7",
+     "dst": "h3",
+     "bw_mbps": 166.97444458763655
+    },
+    {
+     "interval": 0.0,
+     "src": "h9",
+     "dst": "h2",
+     "bw_mbps": 62.27825161936548
+    }
+   ]
+  },
+  {
+   "batch_id": 49,
+   "nf": 20,
+   "run": 8,
+   "flows": [
+    {
+     "interval": 0.0,
+     "src": "h4",
+     "dst": "h6",
+     "bw_mbps": 149.12647574177487
+    },
+    {
+     "interval": 0.0,
+     "src": "h7",
+     "dst": "h3",
+     "bw_mbps": 100.76578807207105
+    },
+    {
+     "interval": 0.0,
+     "src": "h4",
+     "dst": "h1",
+     "bw_mbps": 153.69508574089582
+    },
+    {
+     "interval": 0.0,
+     "src": "h2",
+     "dst": "h3",
+     "bw_mbps": 124.63708024851081
+    },
+    {
+     "interval": 0.0,
+     "src": "h4",
+     "dst": "h9",
+     "bw_mbps": 147.45820483208945
+    },
+    {
+     "interval": 0.0,
+     "src": "h4",
+     "dst": "h7",
+     "bw_mbps": 185.20624400069897
+    },
+    {
+     "interval": 0.0,
+     "src": "h11",
+     "dst": "h1",
+     "bw_mbps": 137.23048173829096
+    },
+    {
+     "interval": 0.0,
+     "src": "h8",
+     "dst": "h11",
+     "bw_mbps": 71.32069685315696
+    },
+    {
+     "interval": 0.0,
+     "src": "h8",
+     "dst": "h7",
+     "bw_mbps": 59.65602458236647
+    },
+    {
+     "interval": 0.0,
+     "src": "h8",
+     "dst": "h10",
+     "bw_mbps": 191.90771509423647
+    },
+    {
+     "interval": 0.0,
+     "src": "h4",
+     "dst": "h7",
+     "bw_mbps": 123.3000245338154
+    },
+    {
+     "interval": 0.0,
+     "src": "h2",
+     "dst": "h8",
+     "bw_mbps": 79.0780996697483
+    },
+    {
+     "interval": 0.0,
+     "src": "h4",
+     "dst": "h1",
+     "bw_mbps": 191.90664871816992
+    },
+    {
+     "interval": 0.0,
+     "src": "h5",
+     "dst": "h9",
+     "bw_mbps": 136.844267833527
+    },
+    {
+     "interval": 0.0,
+     "src": "h7",
+     "dst": "h8",
+     "bw_mbps": 159.34121897559578
+    },
+    {
+     "interval": 0.0,
+     "src": "h7",
+     "dst": "h2",
+     "bw_mbps": 182.14395282246574
+    },
+    {
+     "interval": 0.0,
+     "src": "h11",
+     "dst": "h5",
+     "bw_mbps": 92.8479845344872
+    },
+    {
+     "interval": 0.0,
+     "src": "h2",
+     "dst": "h11",
+     "bw_mbps": 103.50451080691766
+    },
+    {
+     "interval": 0.0,
+     "src": "h7",
+     "dst": "h10",
+     "bw_mbps": 181.7114756548255
+    },
+    {
+     "interval": 0.0,
+     "src": "h7",
+     "dst": "h2",
+     "bw_mbps": 70.24635988283873
+    }
+   ]
+  },
+  {
+   "batch_id": 50,
+   "nf": 20,
+   "run": 9,
+   "flows": [
+    {
+     "interval": 0.0,
+     "src": "h8",
+     "dst": "h10",
+     "bw_mbps": 109.48143632842348
+    },
+    {
+     "interval": 0.0,
+     "src": "h6",
+     "dst": "h5",
+     "bw_mbps": 101.24896408190284
+    },
+    {
+     "interval": 0.0,
+     "src": "h3",
+     "dst": "h11",
+     "bw_mbps": 56.47920802177848
+    },
+    {
+     "interval": 0.0,
+     "src": "h11",
+     "dst": "h1",
+     "bw_mbps": 156.32010871887178
+    },
+    {
+     "interval": 0.0,
+     "src": "h6",
+     "dst": "h9",
+     "bw_mbps": 50.79074078728241
+    },
+    {
+     "interval": 0.0,
+     "src": "h8",
+     "dst": "h10",
+     "bw_mbps": 111.67815408273341
+    },
+    {
+     "interval": 0.0,
+     "src": "h2",
+     "dst": "h6",
+     "bw_mbps": 184.37190619723842
+    },
+    {
+     "interval": 0.0,
+     "src": "h9",
+     "dst": "h10",
+     "bw_mbps": 176.87097023246258
+    },
+    {
+     "interval": 0.0,
+     "src": "h1",
+     "dst": "h7",
+     "bw_mbps": 70.87142283858711
+    },
+    {
+     "interval": 0.0,
+     "src": "h3",
+     "dst": "h8",
+     "bw_mbps": 85.50999696335793
+    },
+    {
+     "interval": 0.0,
+     "src": "h7",
+     "dst": "h3",
+     "bw_mbps": 160.43503981800075
+    },
+    {
+     "interval": 0.0,
+     "src": "h3",
+     "dst": "h4",
+     "bw_mbps": 177.6097429305832
+    },
+    {
+     "interval": 0.0,
+     "src": "h1",
+     "dst": "h2",
+     "bw_mbps": 194.60188403373098
+    },
+    {
+     "interval": 0.0,
+     "src": "h3",
+     "dst": "h9",
+     "bw_mbps": 50.58119347829271
+    },
+    {
+     "interval": 0.0,
+     "src": "h10",
+     "dst": "h2",
+     "bw_mbps": 164.65447162691538
+    },
+    {
+     "interval": 0.0,
+     "src": "h7",
+     "dst": "h2",
+     "bw_mbps": 79.65055208128331
+    },
+    {
+     "interval": 0.0,
+     "src": "h5",
+     "dst": "h4",
+     "bw_mbps": 177.82945730133338
+    },
+    {
+     "interval": 0.0,
+     "src": "h11",
+     "dst": "h4",
+     "bw_mbps": 99.53250476150126
+    },
+    {
+     "interval": 0.0,
+     "src": "h7",
+     "dst": "h2",
+     "bw_mbps": 183.87128273044183
+    },
+    {
+     "interval": 0.0,
+     "src": "h5",
+     "dst": "h4",
+     "bw_mbps": 69.97750908855657
+    }
+   ]
+  },
+  {
+   "batch_id": 51,
+   "nf": 30,
+   "run": 0,
+   "flows": [
+    {
+     "interval": 0.0,
+     "src": "h7",
+     "dst": "h11",
+     "bw_mbps": 62.06687278288031
+    },
+    {
+     "interval": 0.0,
+     "src": "h1",
+     "dst": "h5",
+     "bw_mbps": 98.00819070088187
+    },
+    {
+     "interval": 0.0,
+     "src": "h9",
+     "dst": "h8",
+     "bw_mbps": 126.19109637808609
+    },
+    {
+     "interval": 0.0,
+     "src": "h7",
+     "dst": "h5",
+     "bw_mbps": 189.925073634036
+    },
+    {
+     "interval": 0.0,
+     "src": "h8",
+     "dst": "h6",
+     "bw_mbps": 66.35867688966556
+    },
+    {
+     "interval": 0.0,
+     "src": "h10",
+     "dst": "h4",
+     "bw_mbps": 132.6900869135827
+    },
+    {
+     "interval": 0.0,
+     "src": "h9",
+     "dst": "h3",
+     "bw_mbps": 155.98421148003345
+    },
+    {
+     "interval": 0.0,
+     "src": "h5",
+     "dst": "h3",
+     "bw_mbps": 132.11613669926356
+    },
+    {
+     "interval": 0.0,
+     "src": "h2",
+     "dst": "h10",
+     "bw_mbps": 172.17002949370038
+    },
+    {
+     "interval": 0.0,
+     "src": "h5",
+     "dst": "h9",
+     "bw_mbps": 131.0425410455486
+    },
+    {
+     "interval": 0.0,
+     "src": "h10",
+     "dst": "h3",
+     "bw_mbps": 194.57578189607014
+    },
+    {
+     "interval": 0.0,
+     "src": "h5",
+     "dst": "h2",
+     "bw_mbps": 140.47784419420745
+    },
+    {
+     "interval": 0.0,
+     "src": "h2",
+     "dst": "h6",
+     "bw_mbps": 138.14255962631546
+    },
+    {
+     "interval": 0.0,
+     "src": "h8",
+     "dst": "h9",
+     "bw_mbps": 116.74835394132742
+    },
+    {
+     "interval": 0.0,
+     "src": "h2",
+     "dst": "h6",
+     "bw_mbps": 139.44302923746594
+    },
+    {
+     "interval": 0.0,
+     "src": "h7",
+     "dst": "h6",
+     "bw_mbps": 107.73517189589907
+    },
+    {
+     "interval": 0.0,
+     "src": "h10",
+     "dst": "h4",
+     "bw_mbps": 136.34765212473326
+    },
+    {
+     "interval": 0.0,
+     "src": "h9",
+     "dst": "h8",
+     "bw_mbps": 93.5494253604137
+    },
+    {
+     "interval": 0.0,
+     "src": "h8",
+     "dst": "h9",
+     "bw_mbps": 78.40869928315342
+    },
+    {
+     "interval": 0.0,
+     "src": "h5",
+     "dst": "h1",
+     "bw_mbps": 78.00942923833327
+    },
+    {
+     "interval": 0.0,
+     "src": "h9",
+     "dst": "h1",
+     "bw_mbps": 141.91597698029102
+    },
+    {
+     "interval": 0.0,
+     "src": "h2",
+     "dst": "h7",
+     "bw_mbps": 148.49890834844433
+    },
+    {
+     "interval": 0.0,
+     "src": "h11",
+     "dst": "h1",
+     "bw_mbps": 121.47964880140711
+    },
+    {
+     "interval": 0.0,
+     "src": "h10",
+     "dst": "h8",
+     "bw_mbps": 63.47365417933905
+    },
+    {
+     "interval": 0.0,
+     "src": "h6",
+     "dst": "h4",
+     "bw_mbps": 163.6405882949655
+    },
+    {
+     "interval": 0.0,
+     "src": "h6",
+     "dst": "h2",
+     "bw_mbps": 181.51555562341622
+    },
+    {
+     "interval": 0.0,
+     "src": "h4",
+     "dst": "h10",
+     "bw_mbps": 188.5071523919421
+    },
+    {
+     "interval": 0.0,
+     "src": "h4",
+     "dst": "h11",
+     "bw_mbps": 176.36903347102736
+    },
+    {
+     "interval": 0.0,
+     "src": "h3",
+     "dst": "h9",
+     "bw_mbps": 184.72596820368184
+    },
+    {
+     "interval": 0.0,
+     "src": "h8",
+     "dst": "h2",
+     "bw_mbps": 188.46236597302652
+    }
+   ]
+  },
+  {
+   "batch_id": 52,
+   "nf": 30,
+   "run": 1,
+   "flows": [
+    {
+     "interval": 0.0,
+     "src": "h3",
+     "dst": "h10",
+     "bw_mbps": 138.1370909215339
+    },
+    {
+     "interval": 0.0,
+     "src": "h2",
+     "dst": "h5",
+     "bw_mbps": 182.37185012477866
+    },
+    {
+     "interval": 0.0,
+     "src": "h2",
+     "dst": "h8",
+     "bw_mbps": 176.9296127642469
+    },
+    {
+     "interval": 0.0,
+     "src": "h8",
+     "dst": "h11",
+     "bw_mbps": 125.79257308694007
+    },
+    {
+     "interval": 0.0,
+     "src": "h11",
+     "dst": "h7",
+     "bw_mbps": 138.35033869738277
+    },
+    {
+     "interval": 0.0,
+     "src": "h4",
+     "dst": "h2",
+     "bw_mbps": 55.178874522701236
+    },
+    {
+     "interval": 0.0,
+     "src": "h8",
+     "dst": "h1",
+     "bw_mbps": 86.41099603146014
+    },
+    {
+     "interval": 0.0,
+     "src": "h7",
+     "dst": "h11",
+     "bw_mbps": 169.61063713314542
+    },
+    {
+     "interval": 0.0,
+     "src": "h10",
+     "dst": "h1",
+     "bw_mbps": 112.14709989511614
+    },
+    {
+     "interval": 0.0,
+     "src": "h8",
+     "dst": "h5",
+     "bw_mbps": 75.95111023685763
+    },
+    {
+     "interval": 0.0,
+     "src": "h4",
+     "dst": "h10",
+     "bw_mbps": 132.31981420822297
+    },
+    {
+     "interval": 0.0,
+     "src": "h2",
+     "dst": "h6",
+     "bw_mbps": 155.45611430984474
+    },
+    {
+     "interval": 0.0,
+     "src": "h1",
+     "dst": "h11",
+     "bw_mbps": 151.17287457534908
+    },
+    {
+     "interval": 0.0,
+     "src": "h1",
+     "dst": "h9",
+     "bw_mbps": 106.20545307524604
+    },
+    {
+     "interval": 0.0,
+     "src": "h1",
+     "dst": "h7",
+     "bw_mbps": 115.84424450668448
+    },
+    {
+     "interval": 0.0,
+     "src": "h11",
+     "dst": "h4",
+     "bw_mbps": 126.26397323749727
+    },
+    {
+     "interval": 0.0,
+     "src": "h7",
+     "dst": "h1",
+     "bw_mbps": 166.76639225002185
+    },
+    {
+     "interval": 0.0,
+     "src": "h9",
+     "dst": "h4",
+     "bw_mbps": 128.14076264197178
+    },
+    {
+     "interval": 0.0,
+     "src": "h8",
+     "dst": "h11",
+     "bw_mbps": 108.98826424463391
+    },
+    {
+     "interval": 0.0,
+     "src": "h9",
+     "dst": "h4",
+     "bw_mbps": 123.45402806933873
+    },
+    {
+     "interval": 0.0,
+     "src": "h6",
+     "dst": "h4",
+     "bw_mbps": 54.43624459503606
+    },
+    {
+     "interval": 0.0,
+     "src": "h11",
+     "dst": "h4",
+     "bw_mbps": 56.523093553479114
+    },
+    {
+     "interval": 0.0,
+     "src": "h8",
+     "dst": "h5",
+     "bw_mbps": 155.50731329057538
+    },
+    {
+     "interval": 0.0,
+     "src": "h1",
+     "dst": "h7",
+     "bw_mbps": 197.4781575964511
+    },
+    {
+     "interval": 0.0,
+     "src": "h9",
+     "dst": "h2",
+     "bw_mbps": 138.97755955700865
+    },
+    {
+     "interval": 0.0,
+     "src": "h3",
+     "dst": "h5",
+     "bw_mbps": 109.0399529566871
+    },
+    {
+     "interval": 0.0,
+     "src": "h2",
+     "dst": "h6",
+     "bw_mbps": 75.55237952835219
+    },
+    {
+     "interval": 0.0,
+     "src": "h9",
+     "dst": "h7",
+     "bw_mbps": 125.33578376502247
+    },
+    {
+     "interval": 0.0,
+     "src": "h9",
+     "dst": "h4",
+     "bw_mbps": 197.31149563078014
+    },
+    {
+     "interval": 0.0,
+     "src": "h5",
+     "dst": "h11",
+     "bw_mbps": 165.57847097462007
+    }
+   ]
+  },
+  {
+   "batch_id": 53,
+   "nf": 30,
+   "run": 2,
+   "flows": [
+    {
+     "interval": 0.0,
+     "src": "h1",
+     "dst": "h2",
+     "bw_mbps": 87.48526516185765
+    },
+    {
+     "interval": 0.0,
+     "src": "h2",
+     "dst": "h6",
+     "bw_mbps": 91.86533643845326
+    },
+    {
+     "interval": 0.0,
+     "src": "h3",
+     "dst": "h5",
+     "bw_mbps": 124.70981460158644
+    },
+    {
+     "interval": 0.0,
+     "src": "h5",
+     "dst": "h10",
+     "bw_mbps": 127.3088308031013
+    },
+    {
+     "interval": 0.0,
+     "src": "h4",
+     "dst": "h10",
+     "bw_mbps": 169.4324366978454
+    },
+    {
+     "interval": 0.0,
+     "src": "h1",
+     "dst": "h10",
+     "bw_mbps": 149.2528400005969
+    },
+    {
+     "interval": 0.0,
+     "src": "h11",
+     "dst": "h3",
+     "bw_mbps": 118.20331800695574
+    },
+    {
+     "interval": 0.0,
+     "src": "h7",
+     "dst": "h11",
+     "bw_mbps": 185.47649807596076
+    },
+    {
+     "interval": 0.0,
+     "src": "h9",
+     "dst": "h6",
+     "bw_mbps": 102.61622097459257
+    },
+    {
+     "interval": 0.0,
+     "src": "h9",
+     "dst": "h8",
+     "bw_mbps": 158.8827806565878
+    },
+    {
+     "interval": 0.0,
+     "src": "h9",
+     "dst": "h5",
+     "bw_mbps": 133.6374279749836
+    },
+    {
+     "interval": 0.0,
+     "src": "h1",
+     "dst": "h11",
+     "bw_mbps": 118.4826673790163
+    },
+    {
+     "interval": 0.0,
+     "src": "h6",
+     "dst": "h8",
+     "bw_mbps": 148.83279527181128
+    },
+    {
+     "interval": 0.0,
+     "src": "h6",
+     "dst": "h7",
+     "bw_mbps": 191.08947738036576
+    },
+    {
+     "interval": 0.0,
+     "src": "h7",
+     "dst": "h9",
+     "bw_mbps": 172.20254879396964
+    },
+    {
+     "interval": 0.0,
+     "src": "h3",
+     "dst": "h9",
+     "bw_mbps": 175.253959930766
+    },
+    {
+     "interval": 0.0,
+     "src": "h3",
+     "dst": "h4",
+     "bw_mbps": 181.50442642115857
+    },
+    {
+     "interval": 0.0,
+     "src": "h4",
+     "dst": "h1",
+     "bw_mbps": 142.45191171929707
+    },
+    {
+     "interval": 0.0,
+     "src": "h3",
+     "dst": "h6",
+     "bw_mbps": 165.94760855068768
+    },
+    {
+     "interval": 0.0,
+     "src": "h3",
+     "dst": "h11",
+     "bw_mbps": 121.96492214824607
+    },
+    {
+     "interval": 0.0,
+     "src": "h9",
+     "dst": "h11",
+     "bw_mbps": 95.49451167586636
+    },
+    {
+     "interval": 0.0,
+     "src": "h6",
+     "dst": "h9",
+     "bw_mbps": 169.88883171924107
+    },
+    {
+     "interval": 0.0,
+     "src": "h11",
+     "dst": "h9",
+     "bw_mbps": 174.660176229755
+    },
+    {
+     "interval": 0.0,
+     "src": "h3",
+     "dst": "h8",
+     "bw_mbps": 134.3283055548531
+    },
+    {
+     "interval": 0.0,
+     "src": "h7",
+     "dst": "h9",
+     "bw_mbps": 126.10350398504852
+    },
+    {
+     "interval": 0.0,
+     "src": "h6",
+     "dst": "h10",
+     "bw_mbps": 142.37123234712857
+    },
+    {
+     "interval": 0.0,
+     "src": "h6",
+     "dst": "h11",
+     "bw_mbps": 111.00057919902092
+    },
+    {
+     "interval": 0.0,
+     "src": "h8",
+     "dst": "h3",
+     "bw_mbps": 159.63948131481385
+    },
+    {
+     "interval": 0.0,
+     "src": "h7",
+     "dst": "h8",
+     "bw_mbps": 123.33596815752794
+    },
+    {
+     "interval": 0.0,
+     "src": "h11",
+     "dst": "h9",
+     "bw_mbps": 104.98973719867432
+    }
+   ]
+  },
+  {
+   "batch_id": 54,
+   "nf": 30,
+   "run": 3,
+   "flows": [
+    {
+     "interval": 0.0,
+     "src": "h4",
+     "dst": "h10",
+     "bw_mbps": 137.63776894552984
+    },
+    {
+     "interval": 0.0,
+     "src": "h9",
+     "dst": "h3",
+     "bw_mbps": 185.63026562716627
+    },
+    {
+     "interval": 0.0,
+     "src": "h6",
+     "dst": "h10",
+     "bw_mbps": 152.297320495245
+    },
+    {
+     "interval": 0.0,
+     "src": "h8",
+     "dst": "h10",
+     "bw_mbps": 189.34184018000255
+    },
+    {
+     "interval": 0.0,
+     "src": "h2",
+     "dst": "h10",
+     "bw_mbps": 178.46008495951335
+    },
+    {
+     "interval": 0.0,
+     "src": "h1",
+     "dst": "h8",
+     "bw_mbps": 198.64844673032226
+    },
+    {
+     "interval": 0.0,
+     "src": "h5",
+     "dst": "h9",
+     "bw_mbps": 150.69103132437772
+    },
+    {
+     "interval": 0.0,
+     "src": "h4",
+     "dst": "h11",
+     "bw_mbps": 74.46494329566046
+    },
+    {
+     "interval": 0.0,
+     "src": "h8",
+     "dst": "h9",
+     "bw_mbps": 179.09562996744023
+    },
+    {
+     "interval": 0.0,
+     "src": "h9",
+     "dst": "h8",
+     "bw_mbps": 194.6949420963592
+    },
+    {
+     "interval": 0.0,
+     "src": "h7",
+     "dst": "h3",
+     "bw_mbps": 185.7043976768355
+    },
+    {
+     "interval": 0.0,
+     "src": "h4",
+     "dst": "h3",
+     "bw_mbps": 135.36612552114852
+    },
+    {
+     "interval": 0.0,
+     "src": "h9",
+     "dst": "h7",
+     "bw_mbps": 157.07255302612987
+    },
+    {
+     "interval": 0.0,
+     "src": "h1",
+     "dst": "h2",
+     "bw_mbps": 81.66874755133975
+    },
+    {
+     "interval": 0.0,
+     "src": "h3",
+     "dst": "h10",
+     "bw_mbps": 174.74118954100314
+    },
+    {
+     "interval": 0.0,
+     "src": "h1",
+     "dst": "h5",
+     "bw_mbps": 136.02985285269273
+    },
+    {
+     "interval": 0.0,
+     "src": "h1",
+     "dst": "h5",
+     "bw_mbps": 92.74361929793078
+    },
+    {
+     "interval": 0.0,
+     "src": "h8",
+     "dst": "h10",
+     "bw_mbps": 59.5190865717844
+    },
+    {
+     "interval": 0.0,
+     "src": "h7",
+     "dst": "h11",
+     "bw_mbps": 178.09137326340203
+    },
+    {
+     "interval": 0.0,
+     "src": "h7",
+     "dst": "h10",
+     "bw_mbps": 198.4709022382372
+    },
+    {
+     "interval": 0.0,
+     "src": "h8",
+     "dst": "h3",
+     "bw_mbps": 63.27771396645925
+    },
+    {
+     "interval": 0.0,
+     "src": "h6",
+     "dst": "h2",
+     "bw_mbps": 170.08929818862526
+    },
+    {
+     "interval": 0.0,
+     "src": "h1",
+     "dst": "h3",
+     "bw_mbps": 111.56927410188632
+    },
+    {
+     "interval": 0.0,
+     "src": "h8",
+     "dst": "h4",
+     "bw_mbps": 72.61480616792144
+    },
+    {
+     "interval": 0.0,
+     "src": "h5",
+     "dst": "h7",
+     "bw_mbps": 94.08368702285932
+    },
+    {
+     "interval": 0.0,
+     "src": "h11",
+     "dst": "h5",
+     "bw_mbps": 165.3187830916017
+    },
+    {
+     "interval": 0.0,
+     "src": "h7",
+     "dst": "h9",
+     "bw_mbps": 180.9150536942302
+    },
+    {
+     "interval": 0.0,
+     "src": "h7",
+     "dst": "h10",
+     "bw_mbps": 56.62850916943151
+    },
+    {
+     "interval": 0.0,
+     "src": "h6",
+     "dst": "h9",
+     "bw_mbps": 142.17987927977128
+    },
+    {
+     "interval": 0.0,
+     "src": "h10",
+     "dst": "h7",
+     "bw_mbps": 56.74103652440543
+    }
+   ]
+  },
+  {
+   "batch_id": 55,
+   "nf": 30,
+   "run": 4,
+   "flows": [
+    {
+     "interval": 0.0,
+     "src": "h4",
+     "dst": "h5",
+     "bw_mbps": 62.16131900957449
+    },
+    {
+     "interval": 0.0,
+     "src": "h2",
+     "dst": "h7",
+     "bw_mbps": 119.40046134555794
+    },
+    {
+     "interval": 0.0,
+     "src": "h8",
+     "dst": "h3",
+     "bw_mbps": 199.62079742599263
+    },
+    {
+     "interval": 0.0,
+     "src": "h2",
+     "dst": "h11",
+     "bw_mbps": 127.83081293250075
+    },
+    {
+     "interval": 0.0,
+     "src": "h1",
+     "dst": "h7",
+     "bw_mbps": 147.19971247528503
+    },
+    {
+     "interval": 0.0,
+     "src": "h9",
+     "dst": "h5",
+     "bw_mbps": 155.13180793394514
+    },
+    {
+     "interval": 0.0,
+     "src": "h1",
+     "dst": "h4",
+     "bw_mbps": 71.75941392475241
+    },
+    {
+     "interval": 0.0,
+     "src": "h9",
+     "dst": "h11",
+     "bw_mbps": 151.06682165962474
+    },
+    {
+     "interval": 0.0,
+     "src": "h6",
+     "dst": "h5",
+     "bw_mbps": 59.96577040790913
+    },
+    {
+     "interval": 0.0,
+     "src": "h3",
+     "dst": "h2",
+     "bw_mbps": 187.02977285087547
+    },
+    {
+     "interval": 0.0,
+     "src": "h5",
+     "dst": "h4",
+     "bw_mbps": 145.2528658874314
+    },
+    {
+     "interval": 0.0,
+     "src": "h1",
+     "dst": "h5",
+     "bw_mbps": 116.17279344384167
+    },
+    {
+     "interval": 0.0,
+     "src": "h5",
+     "dst": "h4",
+     "bw_mbps": 77.55554730724253
+    },
+    {
+     "interval": 0.0,
+     "src": "h3",
+     "dst": "h5",
+     "bw_mbps": 115.3886501643166
+    },
+    {
+     "interval": 0.0,
+     "src": "h5",
+     "dst": "h6",
+     "bw_mbps": 138.31530174687754
+    },
+    {
+     "interval": 0.0,
+     "src": "h2",
+     "dst": "h10",
+     "bw_mbps": 145.16482788159956
+    },
+    {
+     "interval": 0.0,
+     "src": "h6",
+     "dst": "h7",
+     "bw_mbps": 79.80682988202024
+    },
+    {
+     "interval": 0.0,
+     "src": "h9",
+     "dst": "h4",
+     "bw_mbps": 98.53013206382778
+    },
+    {
+     "interval": 0.0,
+     "src": "h3",
+     "dst": "h4",
+     "bw_mbps": 175.9139508697505
+    },
+    {
+     "interval": 0.0,
+     "src": "h8",
+     "dst": "h5",
+     "bw_mbps": 156.22437323876034
+    },
+    {
+     "interval": 0.0,
+     "src": "h2",
+     "dst": "h9",
+     "bw_mbps": 91.62181850354622
+    },
+    {
+     "interval": 0.0,
+     "src": "h5",
+     "dst": "h1",
+     "bw_mbps": 137.33006970818946
+    },
+    {
+     "interval": 0.0,
+     "src": "h5",
+     "dst": "h10",
+     "bw_mbps": 179.314856869076
+    },
+    {
+     "interval": 0.0,
+     "src": "h5",
+     "dst": "h9",
+     "bw_mbps": 68.32181028768456
+    },
+    {
+     "interval": 0.0,
+     "src": "h4",
+     "dst": "h7",
+     "bw_mbps": 190.18711281292852
+    },
+    {
+     "interval": 0.0,
+     "src": "h7",
+     "dst": "h10",
+     "bw_mbps": 93.63863817492734
+    },
+    {
+     "interval": 0.0,
+     "src": "h5",
+     "dst": "h7",
+     "bw_mbps": 53.85141191200672
+    },
+    {
+     "interval": 0.0,
+     "src": "h8",
+     "dst": "h3",
+     "bw_mbps": 103.56260727788346
+    },
+    {
+     "interval": 0.0,
+     "src": "h4",
+     "dst": "h5",
+     "bw_mbps": 62.39155072263752
+    },
+    {
+     "interval": 0.0,
+     "src": "h5",
+     "dst": "h1",
+     "bw_mbps": 194.6712061256963
+    }
+   ]
+  },
+  {
+   "batch_id": 56,
+   "nf": 30,
+   "run": 5,
+   "flows": [
+    {
+     "interval": 0.0,
+     "src": "h10",
+     "dst": "h5",
+     "bw_mbps": 139.39684258170527
+    },
+    {
+     "interval": 0.0,
+     "src": "h6",
+     "dst": "h9",
+     "bw_mbps": 156.15142286333835
+    },
+    {
+     "interval": 0.0,
+     "src": "h1",
+     "dst": "h8",
+     "bw_mbps": 59.90336758266157
+    },
+    {
+     "interval": 0.0,
+     "src": "h4",
+     "dst": "h1",
+     "bw_mbps": 103.30270359499536
+    },
+    {
+     "interval": 0.0,
+     "src": "h3",
+     "dst": "h2",
+     "bw_mbps": 95.909638867615
+    },
+    {
+     "interval": 0.0,
+     "src": "h6",
+     "dst": "h8",
+     "bw_mbps": 154.46297114617352
+    },
+    {
+     "interval": 0.0,
+     "src": "h4",
+     "dst": "h7",
+     "bw_mbps": 77.71598601477413
+    },
+    {
+     "interval": 0.0,
+     "src": "h9",
+     "dst": "h2",
+     "bw_mbps": 120.88075247183718
+    },
+    {
+     "interval": 0.0,
+     "src": "h10",
+     "dst": "h4",
+     "bw_mbps": 76.41801207177444
+    },
+    {
+     "interval": 0.0,
+     "src": "h1",
+     "dst": "h4",
+     "bw_mbps": 88.42727539140681
+    },
+    {
+     "interval": 0.0,
+     "src": "h7",
+     "dst": "h5",
+     "bw_mbps": 190.8517707394796
+    },
+    {
+     "interval": 0.0,
+     "src": "h3",
+     "dst": "h7",
+     "bw_mbps": 192.38307150057892
+    },
+    {
+     "interval": 0.0,
+     "src": "h3",
+     "dst": "h2",
+     "bw_mbps": 103.6466097588251
+    },
+    {
+     "interval": 0.0,
+     "src": "h3",
+     "dst": "h10",
+     "bw_mbps": 110.64411217503346
+    },
+    {
+     "interval": 0.0,
+     "src": "h10",
+     "dst": "h8",
+     "bw_mbps": 132.35989189267713
+    },
+    {
+     "interval": 0.0,
+     "src": "h3",
+     "dst": "h11",
+     "bw_mbps": 112.82408576404804
+    },
+    {
+     "interval": 0.0,
+     "src": "h1",
+     "dst": "h11",
+     "bw_mbps": 106.4548118917482
+    },
+    {
+     "interval": 0.0,
+     "src": "h4",
+     "dst": "h11",
+     "bw_mbps": 176.18511431933757
+    },
+    {
+     "interval": 0.0,
+     "src": "h3",
+     "dst": "h11",
+     "bw_mbps": 117.9233380184253
+    },
+    {
+     "interval": 0.0,
+     "src": "h5",
+     "dst": "h6",
+     "bw_mbps": 156.1637384976292
+    },
+    {
+     "interval": 0.0,
+     "src": "h4",
+     "dst": "h9",
+     "bw_mbps": 143.55695466158528
+    },
+    {
+     "interval": 0.0,
+     "src": "h11",
+     "dst": "h4",
+     "bw_mbps": 193.1591714134682
+    },
+    {
+     "interval": 0.0,
+     "src": "h3",
+     "dst": "h4",
+     "bw_mbps": 67.85308356106626
+    },
+    {
+     "interval": 0.0,
+     "src": "h7",
+     "dst": "h5",
+     "bw_mbps": 86.91301859504206
+    },
+    {
+     "interval": 0.0,
+     "src": "h1",
+     "dst": "h6",
+     "bw_mbps": 172.92397500057945
+    },
+    {
+     "interval": 0.0,
+     "src": "h7",
+     "dst": "h3",
+     "bw_mbps": 119.33080406231636
+    },
+    {
+     "interval": 0.0,
+     "src": "h3",
+     "dst": "h5",
+     "bw_mbps": 126.87440181686713
+    },
+    {
+     "interval": 0.0,
+     "src": "h2",
+     "dst": "h6",
+     "bw_mbps": 183.90666379559988
+    },
+    {
+     "interval": 0.0,
+     "src": "h5",
+     "dst": "h10",
+     "bw_mbps": 87.6340934361551
+    },
+    {
+     "interval": 0.0,
+     "src": "h10",
+     "dst": "h1",
+     "bw_mbps": 119.42746390557237
+    }
+   ]
+  },
+  {
+   "batch_id": 57,
+   "nf": 30,
+   "run": 6,
+   "flows": [
+    {
+     "interval": 0.0,
+     "src": "h10",
+     "dst": "h2",
+     "bw_mbps": 125.0235731304573
+    },
+    {
+     "interval": 0.0,
+     "src": "h8",
+     "dst": "h5",
+     "bw_mbps": 151.79246126703526
+    },
+    {
+     "interval": 0.0,
+     "src": "h1",
+     "dst": "h11",
+     "bw_mbps": 79.86881708743914
+    },
+    {
+     "interval": 0.0,
+     "src": "h3",
+     "dst": "h10",
+     "bw_mbps": 141.23125895419102
+    },
+    {
+     "interval": 0.0,
+     "src": "h8",
+     "dst": "h6",
+     "bw_mbps": 90.18269551427736
+    },
+    {
+     "interval": 0.0,
+     "src": "h6",
+     "dst": "h1",
+     "bw_mbps": 157.85050041551602
+    },
+    {
+     "interval": 0.0,
+     "src": "h5",
+     "dst": "h8",
+     "bw_mbps": 106.97100514591963
+    },
+    {
+     "interval": 0.0,
+     "src": "h4",
+     "dst": "h7",
+     "bw_mbps": 83.41080934342617
+    },
+    {
+     "interval": 0.0,
+     "src": "h9",
+     "dst": "h11",
+     "bw_mbps": 139.60147896023682
+    },
+    {
+     "interval": 0.0,
+     "src": "h11",
+     "dst": "h2",
+     "bw_mbps": 175.10057188444495
+    },
+    {
+     "interval": 0.0,
+     "src": "h4",
+     "dst": "h10",
+     "bw_mbps": 181.39770109007927
+    },
+    {
+     "interval": 0.0,
+     "src": "h9",
+     "dst": "h5",
+     "bw_mbps": 128.32107992379667
+    },
+    {
+     "interval": 0.0,
+     "src": "h11",
+     "dst": "h10",
+     "bw_mbps": 78.31200001171698
+    },
+    {
+     "interval": 0.0,
+     "src": "h11",
+     "dst": "h2",
+     "bw_mbps": 75.37141965745994
+    },
+    {
+     "interval": 0.0,
+     "src": "h7",
+     "dst": "h6",
+     "bw_mbps": 147.19808176112778
+    },
+    {
+     "interval": 0.0,
+     "src": "h2",
+     "dst": "h6",
+     "bw_mbps": 133.6618675713664
+    },
+    {
+     "interval": 0.0,
+     "src": "h7",
+     "dst": "h5",
+     "bw_mbps": 150.70340181171736
+    },
+    {
+     "interval": 0.0,
+     "src": "h8",
+     "dst": "h2",
+     "bw_mbps": 142.79275123714416
+    },
+    {
+     "interval": 0.0,
+     "src": "h4",
+     "dst": "h5",
+     "bw_mbps": 106.19482291199802
+    },
+    {
+     "interval": 0.0,
+     "src": "h2",
+     "dst": "h1",
+     "bw_mbps": 129.10607463400692
+    },
+    {
+     "interval": 0.0,
+     "src": "h10",
+     "dst": "h4",
+     "bw_mbps": 93.37237938512271
+    },
+    {
+     "interval": 0.0,
+     "src": "h11",
+     "dst": "h6",
+     "bw_mbps": 151.80943235741398
+    },
+    {
+     "interval": 0.0,
+     "src": "h8",
+     "dst": "h4",
+     "bw_mbps": 123.31367066557199
+    },
+    {
+     "interval": 0.0,
+     "src": "h9",
+     "dst": "h10",
+     "bw_mbps": 77.80234078640713
+    },
+    {
+     "interval": 0.0,
+     "src": "h11",
+     "dst": "h9",
+     "bw_mbps": 139.0894950326305
+    },
+    {
+     "interval": 0.0,
+     "src": "h1",
+     "dst": "h6",
+     "bw_mbps": 199.74913231778626
+    },
+    {
+     "interval": 0.0,
+     "src": "h4",
+     "dst": "h10",
+     "bw_mbps": 64.39723519344649
+    },
+    {
+     "interval": 0.0,
+     "src": "h7",
+     "dst": "h5",
+     "bw_mbps": 116.18800376949203
+    },
+    {
+     "interval": 0.0,
+     "src": "h6",
+     "dst": "h10",
+     "bw_mbps": 170.8497378743321
+    },
+    {
+     "interval": 0.0,
+     "src": "h2",
+     "dst": "h11",
+     "bw_mbps": 63.35856641708723
+    }
+   ]
+  },
+  {
+   "batch_id": 58,
+   "nf": 30,
+   "run": 7,
+   "flows": [
+    {
+     "interval": 0.0,
+     "src": "h6",
+     "dst": "h3",
+     "bw_mbps": 119.8402798759511
+    },
+    {
+     "interval": 0.0,
+     "src": "h7",
+     "dst": "h1",
+     "bw_mbps": 188.51620754582922
+    },
+    {
+     "interval": 0.0,
+     "src": "h2",
+     "dst": "h9",
+     "bw_mbps": 104.23735339168495
+    },
+    {
+     "interval": 0.0,
+     "src": "h2",
+     "dst": "h6",
+     "bw_mbps": 87.2639877286324
+    },
+    {
+     "interval": 0.0,
+     "src": "h10",
+     "dst": "h1",
+     "bw_mbps": 76.96501243747147
+    },
+    {
+     "interval": 0.0,
+     "src": "h9",
+     "dst": "h4",
+     "bw_mbps": 166.97444458763655
+    },
+    {
+     "interval": 0.0,
+     "src": "h1",
+     "dst": "h2",
+     "bw_mbps": 62.27825161936548
+    },
+    {
+     "interval": 0.0,
+     "src": "h7",
+     "dst": "h11",
+     "bw_mbps": 95.0373677818438
+    },
+    {
+     "interval": 0.0,
+     "src": "h2",
+     "dst": "h4",
+     "bw_mbps": 124.26745393328834
+    },
+    {
+     "interval": 0.0,
+     "src": "h2",
+     "dst": "h9",
+     "bw_mbps": 101.521353493756
+    },
+    {
+     "interval": 0.0,
+     "src": "h7",
+     "dst": "h1",
+     "bw_mbps": 117.32512856416899
+    },
+    {
+     "interval": 0.0,
+     "src": "h10",
+     "dst": "h2",
+     "bw_mbps": 141.34385285546054
+    },
+    {
+     "interval": 0.0,
+     "src": "h4",
+     "dst": "h10",
+     "bw_mbps": 60.9801301189502
+    },
+    {
+     "interval": 0.0,
+     "src": "h1",
+     "dst": "h10",
+     "bw_mbps": 126.78992459713237
+    },
+    {
+     "interval": 0.0,
+     "src": "h10",
+     "dst": "h7",
+     "bw_mbps": 74.74431554653599
+    },
+    {
+     "interval": 0.0,
+     "src": "h1",
+     "dst": "h4",
+     "bw_mbps": 101.30837092397869
+    },
+    {
+     "interval": 0.0,
+     "src": "h1",
+     "dst": "h9",
+     "bw_mbps": 189.99053182709562
+    },
+    {
+     "interval": 0.0,
+     "src": "h3",
+     "dst": "h5",
+     "bw_mbps": 113.25475317151165
+    },
+    {
+     "interval": 0.0,
+     "src": "h7",
+     "dst": "h3",
+     "bw_mbps": 194.30286251181647
+    },
+    {
+     "interval": 0.0,
+     "src": "h9",
+     "dst": "h2",
+     "bw_mbps": 61.64307232711933
+    },
+    {
+     "interval": 0.0,
+     "src": "h10",
+     "dst": "h5",
+     "bw_mbps": 133.7113628980062
+    },
+    {
+     "interval": 0.0,
+     "src": "h9",
+     "dst": "h3",
+     "bw_mbps": 168.36412572355323
+    },
+    {
+     "interval": 0.0,
+     "src": "h2",
+     "dst": "h10",
+     "bw_mbps": 172.75300135509764
+    },
+    {
+     "interval": 0.0,
+     "src": "h10",
+     "dst": "h4",
+     "bw_mbps": 101.01835432867932
+    },
+    {
+     "interval": 0.0,
+     "src": "h6",
+     "dst": "h2",
+     "bw_mbps": 102.52675815787525
+    },
+    {
+     "interval": 0.0,
+     "src": "h9",
+     "dst": "h2",
+     "bw_mbps": 124.50121929484814
+    },
+    {
+     "interval": 0.0,
+     "src": "h10",
+     "dst": "h1",
+     "bw_mbps": 169.53379637323914
+    },
+    {
+     "interval": 0.0,
+     "src": "h10",
+     "dst": "h4",
+     "bw_mbps": 60.314442411029084
+    },
+    {
+     "interval": 0.0,
+     "src": "h8",
+     "dst": "h9",
+     "bw_mbps": 64.03939941303554
+    },
+    {
+     "interval": 0.0,
+     "src": "h7",
+     "dst": "h6",
+     "bw_mbps": 90.49089156921767
+    }
+   ]
+  },
+  {
+   "batch_id": 59,
+   "nf": 30,
+   "run": 8,
+   "flows": [
+    {
+     "interval": 0.0,
+     "src": "h4",
+     "dst": "h6",
+     "bw_mbps": 159.34121897559578
+    },
+    {
+     "interval": 0.0,
+     "src": "h7",
+     "dst": "h3",
+     "bw_mbps": 182.14395282246574
+    },
+    {
+     "interval": 0.0,
+     "src": "h4",
+     "dst": "h1",
+     "bw_mbps": 92.8479845344872
+    },
+    {
+     "interval": 0.0,
+     "src": "h2",
+     "dst": "h3",
+     "bw_mbps": 103.50451080691766
+    },
+    {
+     "interval": 0.0,
+     "src": "h4",
+     "dst": "h9",
+     "bw_mbps": 181.7114756548255
+    },
+    {
+     "interval": 0.0,
+     "src": "h4",
+     "dst": "h7",
+     "bw_mbps": 70.24635988283873
+    },
+    {
+     "interval": 0.0,
+     "src": "h11",
+     "dst": "h1",
+     "bw_mbps": 164.64429490414844
+    },
+    {
+     "interval": 0.0,
+     "src": "h8",
+     "dst": "h11",
+     "bw_mbps": 64.64247353204487
+    },
+    {
+     "interval": 0.0,
+     "src": "h8",
+     "dst": "h7",
+     "bw_mbps": 153.5271886517703
+    },
+    {
+     "interval": 0.0,
+     "src": "h8",
+     "dst": "h10",
+     "bw_mbps": 155.3218122836543
+    },
+    {
+     "interval": 0.0,
+     "src": "h4",
+     "dst": "h7",
+     "bw_mbps": 192.49995981593406
+    },
+    {
+     "interval": 0.0,
+     "src": "h2",
+     "dst": "h8",
+     "bw_mbps": 176.52394491579224
+    },
+    {
+     "interval": 0.0,
+     "src": "h4",
+     "dst": "h1",
+     "bw_mbps": 125.54321060775113
+    },
+    {
+     "interval": 0.0,
+     "src": "h5",
+     "dst": "h9",
+     "bw_mbps": 79.64722325145226
+    },
+    {
+     "interval": 0.0,
+     "src": "h7",
+     "dst": "h8",
+     "bw_mbps": 72.5239802402322
+    },
+    {
+     "interval": 0.0,
+     "src": "h7",
+     "dst": "h2",
+     "bw_mbps": 129.30802920947352
+    },
+    {
+     "interval": 0.0,
+     "src": "h11",
+     "dst": "h5",
+     "bw_mbps": 126.46862304626724
+    },
+    {
+     "interval": 0.0,
+     "src": "h2",
+     "dst": "h11",
+     "bw_mbps": 60.713124805825245
+    },
+    {
+     "interval": 0.0,
+     "src": "h7",
+     "dst": "h10",
+     "bw_mbps": 185.48309451720343
+    },
+    {
+     "interval": 0.0,
+     "src": "h7",
+     "dst": "h2",
+     "bw_mbps": 126.11258467256829
+    },
+    {
+     "interval": 0.0,
+     "src": "h11",
+     "dst": "h1",
+     "bw_mbps": 155.19421645805525
+    },
+    {
+     "interval": 0.0,
+     "src": "h6",
+     "dst": "h4",
+     "bw_mbps": 82.9932544501898
+    },
+    {
+     "interval": 0.0,
+     "src": "h2",
+     "dst": "h8",
+     "bw_mbps": 86.58294257659934
+    },
+    {
+     "interval": 0.0,
+     "src": "h11",
+     "dst": "h9",
+     "bw_mbps": 51.78742665317655
+    },
+    {
+     "interval": 0.0,
+     "src": "h4",
+     "dst": "h10",
+     "bw_mbps": 101.48469159728808
+    },
+    {
+     "interval": 0.0,
+     "src": "h3",
+     "dst": "h10",
+     "bw_mbps": 90.02634476906087
+    },
+    {
+     "interval": 0.0,
+     "src": "h2",
+     "dst": "h9",
+     "bw_mbps": 113.51027852457705
+    },
+    {
+     "interval": 0.0,
+     "src": "h1",
+     "dst": "h8",
+     "bw_mbps": 106.53890777195221
+    },
+    {
+     "interval": 0.0,
+     "src": "h4",
+     "dst": "h3",
+     "bw_mbps": 175.1474310145481
+    },
+    {
+     "interval": 0.0,
+     "src": "h10",
+     "dst": "h8",
+     "bw_mbps": 183.72015738888038
+    }
+   ]
+  },
+  {
+   "batch_id": 60,
+   "nf": 30,
+   "run": 9,
+   "flows": [
+    {
+     "interval": 0.0,
+     "src": "h8",
+     "dst": "h10",
+     "bw_mbps": 184.29551741353762
+    },
+    {
+     "interval": 0.0,
+     "src": "h6",
+     "dst": "h5",
+     "bw_mbps": 80.45797906467693
+    },
+    {
+     "interval": 0.0,
+     "src": "h3",
+     "dst": "h11",
+     "bw_mbps": 51.2378840436882
+    },
+    {
+     "interval": 0.0,
+     "src": "h11",
+     "dst": "h1",
+     "bw_mbps": 62.5255396215432
+    },
+    {
+     "interval": 0.0,
+     "src": "h6",
+     "dst": "h9",
+     "bw_mbps": 130.96541604137883
+    },
+    {
+     "interval": 0.0,
+     "src": "h8",
+     "dst": "h10",
+     "bw_mbps": 52.61972639799496
+    },
+    {
+     "interval": 0.0,
+     "src": "h2",
+     "dst": "h6",
+     "bw_mbps": 62.725484266480215
+    },
+    {
+     "interval": 0.0,
+     "src": "h9",
+     "dst": "h10",
+     "bw_mbps": 124.51124735652017
+    },
+    {
+     "interval": 0.0,
+     "src": "h1",
+     "dst": "h7",
+     "bw_mbps": 188.13894785736738
+    },
+    {
+     "interval": 0.0,
+     "src": "h3",
+     "dst": "h8",
+     "bw_mbps": 113.01611371579041
+    },
+    {
+     "interval": 0.0,
+     "src": "h7",
+     "dst": "h3",
+     "bw_mbps": 109.72022323924804
+    },
+    {
+     "interval": 0.0,
+     "src": "h3",
+     "dst": "h4",
+     "bw_mbps": 145.8076306785245
+    },
+    {
+     "interval": 0.0,
+     "src": "h1",
+     "dst": "h2",
+     "bw_mbps": 64.01266981010994
+    },
+    {
+     "interval": 0.0,
+     "src": "h3",
+     "dst": "h9",
+     "bw_mbps": 136.97002285572574
+    },
+    {
+     "interval": 0.0,
+     "src": "h10",
+     "dst": "h2",
+     "bw_mbps": 75.88327892837911
+    },
+    {
+     "interval": 0.0,
+     "src": "h7",
+     "dst": "h2",
+     "bw_mbps": 141.3332522507406
+    },
+    {
+     "interval": 0.0,
+     "src": "h5",
+     "dst": "h4",
+     "bw_mbps": 193.74888618424544
+    },
+    {
+     "interval": 0.0,
+     "src": "h11",
+     "dst": "h4",
+     "bw_mbps": 58.12598050012569
+    },
+    {
+     "interval": 0.0,
+     "src": "h7",
+     "dst": "h2",
+     "bw_mbps": 133.25910793605257
+    },
+    {
+     "interval": 0.0,
+     "src": "h5",
+     "dst": "h4",
+     "bw_mbps": 140.95712287573633
+    },
+    {
+     "interval": 0.0,
+     "src": "h7",
+     "dst": "h5",
+     "bw_mbps": 72.3956716192697
+    },
+    {
+     "interval": 0.0,
+     "src": "h6",
+     "dst": "h1",
+     "bw_mbps": 90.24658285478026
+    },
+    {
+     "interval": 0.0,
+     "src": "h4",
+     "dst": "h1",
+     "bw_mbps": 199.23258599856683
+    },
+    {
+     "interval": 0.0,
+     "src": "h7",
+     "dst": "h1",
+     "bw_mbps": 199.6946406002024
+    },
+    {
+     "interval": 0.0,
+     "src": "h7",
+     "dst": "h8",
+     "bw_mbps": 68.20034370049095
+    },
+    {
+     "interval": 0.0,
+     "src": "h3",
+     "dst": "h1",
+     "bw_mbps": 155.82023941245035
+    },
+    {
+     "interval": 0.0,
+     "src": "h4",
+     "dst": "h7",
+     "bw_mbps": 192.63841797352808
+    },
+    {
+     "interval": 0.0,
+     "src": "h2",
+     "dst": "h10",
+     "bw_mbps": 85.51791477397796
+    },
+    {
+     "interval": 0.0,
+     "src": "h1",
+     "dst": "h2",
+     "bw_mbps": 141.66911710602568
+    },
+    {
+     "interval": 0.0,
+     "src": "h10",
+     "dst": "h4",
+     "bw_mbps": 56.45461164712427
+    }
+   ]
+  }
+ ]
+}

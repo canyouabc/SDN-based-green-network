@@ -1,0 +1,12 @@
+# dpid  type   energy(W)
+1	SNDLIB	146	# Berlin
+2	SNDLIB	146	# Erlangen
+3	SNDLIB	146	# Essen
+4	SNDLIB	146	# Frankfurt
+5	SNDLIB	146	# Hamburg
+6	SNDLIB	146	# Hannover
+7	SNDLIB	146	# IP
+8	SNDLIB	146	# Koeln
+9	SNDLIB	146	# Leipzig
+10	SNDLIB	146	# Muenchen
+11	SNDLIB	146	# Stuttgart
